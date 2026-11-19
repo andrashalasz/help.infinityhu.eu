@@ -1,0 +1,69 @@
+<p>A szállítói megrendeléssel rendeljük meg a beszállítótól azt, ami a vevői rendeléshez hiányzik, vagy amivel a készletet töltjük fel. A beérkező árut a szállítói rendelésből bevételezzük, és a rendszer magától lefoglalja a várakozó vevői rendelésekre.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Megrendelések → Szállítói megrendelések.</strong> Új szállítói rendelés a lista fölötti <strong>+ Létrehozás</strong> gombbal készül, vagy – a leggyakrabban – a vevői megrendelésről.</p>
+
+<h2 id="letrehozas-vevoi-rendelesbol">Létrehozás a vevői megrendelésből</h2>
+
+<ol>
+<li><p><strong>Nyisd meg a vevői megrendelést.</strong> Ha valamelyik tétel nincs raktáron, a fejléc alatt sárga sáv jelenik meg.</p></li>
+<li><p><strong>Kattints a Rendelés indítása gombra.</strong> Megnyílik a „Beszerzésre váró termékek” ablak, a hiányzó tételek előre kijelölve.</p></li>
+<li><p><strong>Ellenőrizd a mennyiségeket, és válaszd ki tételenként a szállítót.</strong></p></li>
+<li><p><strong>Kattints a + Szállítói megrendelés létrehozása gombra.</strong> Szállítónként egy szállítói rendelés készül; a sárga sáv eltűnik, a bizonylatláncban megjelenik a PU/… sorszám.</p></li>
+</ol>
+
+<h2 id="arak-penznem">Árak és pénznem</h2>
+
+<p>A szállítói rendelés a szállító pénznemében készül, a tételek ára a termék ugyanilyen pénznemű beszerzési ára. Devizás tételnél a nettó/bruttó érték alatt a forintos érték és a használt árfolyam is látszik (a rendelés napjának MNB-árfolyama). A tényleges készletérték a bevételezés napján, az akkori árfolyamon számolódik.</p>
+
+<p><img src="/media/img_f894df6b7425.png" class="shot" loading="lazy" alt="Devizás szállítói rendelés tétele forintos értékkel és árfolyammal, alatta a visszaigazolás"></p>
+
+<p>A Szállító blokkban látszik a szállító fizetési határideje, a részleteknél pedig megadható a <strong>Várható érkezés</strong>.</p>
+
+<h2 id="visszaigazolas">Visszaigazolás rögzítése</h2>
+
+<p>Amikor a szállító visszaigazolta a rendelést, a tétel alatti <strong>Visszaigazolások</strong> részben add meg a <strong>visszaigazolt mennyiséget</strong> és a <strong>dátumot</strong>, majd kattints a <strong>Hozzáadás</strong> gombra.</p>
+
+<div class="call tip">
+<p>Egy tételhez több visszaigazolás is felvehető, ha a szállító részletekben igazol vissza. A tételsoron a „Visszaigazolt mennyiség” oszlop mutatja, mennyi van már visszaigazolva a rendeltből.</p>
+</div>
+
+<h2 id="veglegesites">Véglegesítés</h2>
+
+<p>Kattints a <strong>Véglegesít</strong> gombra, és erősítsd meg. Véglegesítés után a rendeléshez már nem adható tétel, és nem törölhető belőle tétel.</p>
+
+<div class="call warn">
+<p>Raktári bevét csak visszaigazolt tételre indítható. Ha a <strong>Raktári bevét</strong> gombra „Művelet megtagadva, sem a tételek sem a beszerzés nincs visszaigazolva” üzenet jön, előbb rögzítsd a visszaigazolást.</p>
+</div>
+
+<h2 id="raktari-bevet">Raktári bevét</h2>
+
+<ol>
+<li><p><strong>Kattints a Raktári bevét gombra</strong> a szállítói rendelésen. A bevét a rendelés tételeivel, áraival és a szállítóval nyílik meg.</p></li>
+<li><p><strong>Sorszámkezelt terméknél írd be a sorozatszámokat</strong> a Sorozatszám oszlopba (darabonként egy mező), és mentsd mindegyiket a mező melletti mentés ikonnal.</p></li>
+<li><p><strong>Zárd le a bevétet</strong> a <strong>Lezárás módja</strong> gomb egyik opciójával.</p></li>
+</ol>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Lezárás módja</th><th>Mikor</th><th>Hatás</th></tr></thead>
+<tbody>
+<tr><td><strong>Lezárás jóváhagyással</strong></td><td>Ha a rendelésen „Ellenőrzés szükséges: Igen”</td><td>A jóváhagyó személynek is el kell fogadnia.</td></tr>
+<tr><td><strong>Lezárás azonnal</strong></td><td>Ha „Ellenőrzés szükséges: Nem” (alapértelmezett)</td><td>Azonnal létrejön a raktármozgás (WM/…), nő a készlet.</td></tr>
+</tbody>
+</table>
+
+<p>A lezárással a beérkezett áru <strong>magától lefoglalódik</strong> a vevői megrendelésre, amelyből a szállítói rendelés indult; a vevői rendelés „Foglalt · Szállításra kész” lesz. Külön <strong>Foglalás</strong> gombot nem kell nyomni.</p>
+
+<h2 id="statuszok">A szállítói megrendelés állapotai</h2>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Állapot</th><th>Jelentése</th></tr></thead>
+<tbody>
+<tr><td><strong>Nyitott</strong></td><td>Szerkeszthető, tételek felvehetők és törölhetők.</td></tr>
+<tr><td><strong>Visszaigazolásra vár</strong></td><td>Véglegesítve, a szállító visszaigazolására vár.</td></tr>
+<tr><td><strong>Visszaigazolt</strong></td><td>A tételek visszaigazolva, bevételezhető.</td></tr>
+<tr><td><strong>Beérkezett</strong></td><td>Az áru bevételezve.</td></tr>
+<tr><td><strong>Törölve</strong></td><td>Törölt szállítói rendelés.</td></tr>
+</tbody>
+</table>
