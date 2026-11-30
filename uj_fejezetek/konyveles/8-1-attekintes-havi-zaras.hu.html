@@ -1,0 +1,71 @@
+<p>A havi zárás a Könyvelés legfontosabb visszatérő feladata. A rendszer egy ellenőrzőlistát ad hozzá: látod, mi van kész, mi nem, és minden lépésnél egy gomb oda visz, ahol a lépést elvégzed.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Áttekintés</strong>, vagyis a főoldal <strong>Könyvelés</strong> füle. A tetején a <strong>Havi zárás – 2026. október</strong> kártya áll. Alatta az év eredménye, az időszakzárás állapota és a gyors elérés linkjei látszanak.</p>
+
+<!-- KÉP: A Könyvelés fül teteje, a Havi zárás kártya | /site/index?tab=booking | a hónap neve, az x/y lépés kész jelzés, a lépések sora pipákkal és a „Most ez jön” címke -->
+
+<h2 id="hogyan-zarj">Így zárod le a hónapot</h2>
+
+<ol>
+<li>Nyisd meg a <strong>Könyvelés → Áttekintés</strong> oldalt. A rendszer alapból a legrégebbi, még nyitott, már elmúlt hónapot mutatja.</li>
+<li>Más hónaphoz az <strong>Előző hónap</strong> és a <strong>Következő hónap</strong> gombbal lépj.</li>
+<li>Keresd a <strong>Most ez jön</strong> jelzést. Az az első lépés, ami még nincs kész.</li>
+<li>Kattints a lépés gombjára. A lépés oldala nagy panelben nyílik a dashboard fölött.</li>
+<li>Végezd el a teendőt. Az oldal tetején látod, hányadik lépésnél jársz, és a <strong>Következő lépés</strong> gomb a folytatásra visz.</li>
+<li>A <strong>Vissza a havi záráshoz</strong> gombbal térsz vissza a listához. A lépés pipát kap, ha nincs több teendő.</li>
+<li>Amikor az első hat lépés kész, kattints a <strong>Hónap zárása</strong> gombra.</li>
+<li>Végül az <strong>Átadás a könyvelőnek</strong> lépésben állítsd össze a csomagot.</li>
+</ol>
+
+<p>A kártya mutatja az <strong>x/y lépés kész</strong> arányt. Minden lépés mellett egy rövid mondat írja, mi vár még. Például: <em>12 számla vár átvételre</em>, <em>3 tétel kód nélkül</em>, <em>2 eszköznél még nincs elszámolva</em>.</p>
+
+<h2 id="a-lepesek">A nyolc lépés röviden</h2>
+
+<table class="erp-table">
+<thead><tr class="header"><th><strong>Lépés</strong></th><th><strong>Mikor kész</strong></th><th><strong>Részletek</strong></th></tr></thead>
+<tbody>
+<tr class="odd"><td>Beérkezett számlák átvétele</td><td>Nincs átvételre váró NAV-számla, feldolgozatlan fájl vagy NAV-eltérés.</td><td><a href="/hu/8-4-szamlak-beerkezese">8.4</a></td></tr>
+<tr class="even"><td>Kontírozás ellenőrzése</td><td>Nincs Normál (javítandó) tranzakció, és nincs jóváhagyásra váró költségkategória-javaslat.</td><td><a href="/hu/8-5-kontirozas">8.5</a></td></tr>
+<tr class="odd"><td>E-ÁFA kódok</td><td>Nincs kód nélküli számlatétel a hónapban.</td><td><a href="/hu/8-6-e-afa">8.6</a></td></tr>
+<tr class="even"><td>Bankkivonat feldolgozása</td><td>Minden banki tétel feldolgozott, vagy kézzel késznek jelölted.</td><td>lásd lent</td></tr>
+<tr class="odd"><td>Értékcsökkenés elszámolása</td><td>Minden aktív eszköz écs-je a hónap végéig el van számolva.</td><td><a href="/hu/8-7-targyi-eszkozok">8.7</a></td></tr>
+<tr class="even"><td>ÁFA-bevallás</td><td>Te jelölöd késznek, ha az E-ÁFA riport egyezik a NAV adataival.</td><td><a href="/hu/8-6-e-afa">8.6</a></td></tr>
+<tr class="odd"><td>Hónap zárása</td><td>Mindkét időszak (bizonylatok és könyvelés) le van zárva.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9</a></td></tr>
+<tr class="even"><td>Átadás a könyvelőnek</td><td>A hónap lezárása után készült átadási csomag.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9</a></td></tr>
+</tbody>
+</table>
+
+<h2 id="bankkivonat">Bankkivonat feldolgozása</h2>
+
+<p>Ennek a lépésnek a <strong>Havi munka → Bankkivonatok</strong> menüpont az oldala. Töltsd fel a banktól kapott kivonatot. A rendszer párosítja a tételeket a számlákkal. Ami nem párosítható, az a gyűjtő számlán vár, amíg el nem rendezed.</p>
+
+<p>Ha a hónapra nincs feltöltött kivonat (például mert bankszinkronnal dolgozol), a lépés mellett megjelenik a <strong>Késznek jelölöm</strong> gomb. A bankkivonatok kezelését a Pénzügy fejezet írja le.</p>
+
+<h2 id="kezzel-jelolheto">Kézzel késznek jelölhető lépések</h2>
+
+<p>Két lépést a rendszer nem tud kiszámolni: a bankot (ha nincs kivonat) és az <strong>ÁFA-bevallást</strong>. Az ÁFA-bevallás addig <em>Még nincs késznek jelölve</em>, amíg a <strong>Késznek jelölöm</strong> gombbal nem jelzed, hogy leadtad vagy átadtad a bevallást.</p>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>A jelölést visszavonhatod. Ha utólag hibát találsz az E-ÁFA tételekben, vedd le a pipát, javíts, majd jelöld újra.</p>
+</div>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha zárni próbálsz, miközben még van nyitott lépés, a rendszer rákérdez: <em>Még 2 lépés nincs kész. Biztosan lezárod?</em> Lezárás után az adott hónapra már nem lehet könyvelni. A kérdést csak akkor erősítsd meg, ha tudod, mit csinálsz.</p>
+</div>
+
+<!-- KÉP: Egy lépés oldala a nagy panelben, a bevezető szöveggel és a „Következő lépés” gombbal | /booking/posting-review/index?from=close | a „Havi zárás 2/8. lépés” felirat, a magyarázó szöveg, a „Következő lépés” és a „Vissza a havi záráshoz” gomb -->
+
+<h2 id="fogalmak">Fogalmak, amikbe belefuthatsz</h2>
+
+<p>A Könyvelés oldalain a szavak mellett kis <strong>?</strong> gomb áll. Rákattintva a fogalom rövid magyarázatát kapod.</p>
+
+<ul>
+<li><strong>Kontír</strong>: megmondja, melyik főkönyvi számlára és melyik oldalára (tartozik vagy követel) kerül a bizonylat összege.</li>
+<li><strong>Főkönyvi szám</strong>: a számlatükör egy száma, például 5211 az anyagköltség, 384 a bankszámla.</li>
+<li><strong>E-ÁFA kód</strong>: a számlatétel ÁFA-kategóriája a NAV e-ÁFA rendszerében.</li>
+<li><strong>Gazdasági időszak</strong>: egy év vagy hónap, amelyet le lehet zárni.</li>
+<li><strong>Nyitó egyenleg</strong>: a főkönyvi számlák egyenlege az év elején.</li>
+<li><strong>Gyűjtő számla</strong>: átmeneti számla a még nem azonosított tételeknek.</li>
+</ul>

@@ -1,0 +1,78 @@
+<p>A hónap végén két dolgot kell tenned: lezárni a hónapot, hogy a számok utólag ne változzanak, és átadni a kontírozott tételeket a könyvelőnek. Ez a havi folyamat 7. és 8. lépése.</p>
+
+<h2 id="idoszakok">Gazdasági időszakok</h2>
+
+<p>Az időszak azt szabályozza, hogy egy hónapba lehet-e még bizonylatot rögzíteni vagy módosítani. Évente <strong>két időszak</strong> van:</p>
+
+<ul>
+<li><strong>Bizonylatok (analitika)</strong>: a számlák, a bank, a pénztár és a raktár. Jellemzően az ÁFA-bevallás után zárjuk.</li>
+<li><strong>Könyvelés (főkönyv)</strong>: a kontír. Az évet a beszámoló után zárjuk, május 31-ig.</li>
+</ul>
+
+<p>Azért van két külön időszak, hogy a könyvelőnek nyitva maradhasson a könyvelés akkor is, amikor új gazdasági esemény már nem keletkezik.</p>
+
+<p>Egy hónap állapota lehet: <strong>Új – még nem rögzíthető</strong> (csak törzsadat hozható létre), <strong>Nyitott</strong> (rögzíthető és módosítható), <strong>Lezárt</strong>, <strong>Lezárt – automatikusan</strong>, illetve <strong>Kézzel nyitva</strong>.</p>
+
+<!-- KÉP: A Gazdasági időszakok lista az év sorával és a lenyitott hónapokkal | /booking/economic-period/index | a Bizonylatok és Könyvelés oszlop állapota, a hónapsorok Lezárás / Megnyitás gombbal és a Lezárás előtti ellenőrzés -->
+
+<h2 id="hogyan-zarj">Így zárod le a hónapot</h2>
+
+<p><strong>A legegyszerűbb mód:</strong> a <strong>Könyvelés → Áttekintés</strong> oldalon, a havi zárás listán kattints a <strong>Hónap zárása</strong> gombra. A gomb mindkét időszakot lezárja.</p>
+
+<p><strong>Hónap szerinti kezelés:</strong></p>
+
+<ol>
+<li>Nyisd meg a <strong>Könyvelés → Havi munka → Hónap zárása</strong> oldalt.</li>
+<li>Kattints az év sorának elején a nyílra (<strong>Hónapok megjelenítése</strong>).</li>
+<li>A hónap sorában olvasd el a <strong>Lezárás előtti ellenőrzés</strong> eredményét: <em>Kód nélküli E-ÁFA tétel</em> és <em>Normál (nem kontírozott) tranzakció</em>. Ha mindkettő <em>Rendben</em>, mehet.</li>
+<li>Kattints a <strong>Lezárás</strong> gombra a <strong>Bizonylatok nyitva</strong> vagy a <strong>Könyvelés nyitva</strong> oszlopban.</li>
+<li>Erősítsd meg a kérdést. Lezárás után a hónap kontírja nem módosítható, és a hónapba nem menthető számla, bank-, pénztár- és raktárbizonylat.</li>
+</ol>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha a hónapban még van javítandó tétel, a rendszer ezt kiírja: <em>Figyelem, a hónapban még van javítandó tétel</em>. Zárni ettől még lehet, de a lezárt hónapba utólag már nem tudsz számlát rögzíteni. Ha mégis kell, nyisd meg újra a hónapot a <strong>Megnyitás</strong> gombbal.</p>
+</div>
+
+<h3 id="automatikus-zaras">Automatikus zárás</h3>
+
+<p>A <strong>Könyvelés → Beállítások → Általános beállítások → Időszakzárás</strong> részen bekapcsolhatod:</p>
+
+<ul>
+<li><strong>Új év automatikus nyitása</strong>: január 1-jén megnyílik az új év. Az előző év nyitva marad, amíg kézzel le nem zárod.</li>
+<li><strong>Bizonylatok automatikus zárása</strong>: az ÁFA-bevallás határideje után a bevallási időszak hónapjai lezárulnak.</li>
+<li><strong>Könyvelés automatikus zárása</strong>: a hónap vége után megadott számú nappal lezárul, de csak ha nincs Normál tranzakció és kód nélküli E-ÁFA tétel. Ha van, a hónap nyitva marad, és a lista jelzi: <em>Automatikus zárás vár: javítandó tétel</em>.</li>
+</ul>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>A kézzel kinyitott hónapot az automatika nem zárja vissza (<em>Kézzel nyitva</em>). Az évet mindig kézzel kell lezárni.</p>
+</div>
+
+<h2 id="atadas">Átadás a könyvelőnek</h2>
+
+<p>A lezárt hónap kontírozott tételeiből fájl készül a könyvelőprogramba. Az átadott tételek <strong>Átadva</strong> státuszt kapnak, így semmi nem megy át kétszer.</p>
+
+<ol>
+<li>Nyisd meg a <strong>Könyvelés → Havi munka → Átadás a könyvelőnek</strong> oldalt (pénzügyi csomagok). Ha még nincs csomag, kattints a <strong>Létrehozás</strong> gombra, és adj neki nevet (<strong>Csomag neve</strong>).</li>
+<li>A csomagban nyisd meg az <strong>Átadás a könyvelőnek</strong> fület.</li>
+<li>Válaszd ki a <strong>Könyvelési időszak</strong>ot.</li>
+<li>Nézd meg az állapotot: <strong>Kész (Kontírozott)</strong>: ennyi megy át, <strong>Hiányzik (Normál)</strong>: ennyi még nincs kontírozva, <strong>Már átadva</strong>: ezek korábban kimentek.</li>
+<li>Ha hiányzik tétel, kattints a <strong>Kontír ellenőrzés megnyitása</strong> gombra, és rendezd.</li>
+<li>Válaszd ki a <strong>Fájlformátum</strong>ot (CSV vagy XLSX), majd kattints az <strong>Átadás</strong> gombra.</li>
+<li>Az <strong>A csomag átadásai</strong> listából a <strong>Letöltés</strong> gombbal tudod letölteni a fájlt.</li>
+</ol>
+
+<p>A tárgyi eszközök főkönyvi tételei (écs, kivezetés, aktiválás) ugyanebbe a fájlba kerülnek. A <strong>Függő</strong> eszköztételek nem mennek át, mert hiányzik a számla vagy a kontír. A rendszer ezt kiírja: <em>{hónap}: 2 tárgyi eszköz tétel Függő (hiányzó számla vagy kontír), ezek most nem kerülnek át.</em></p>
+
+<!-- KÉP: A csomag Átadás a könyvelőnek füle | /finance/finance-package/view?selected_tab=Booking | a Könyvelési időszak választó, a Kész / Hiányzik / Már átadva jelzés, a Fájlformátum és az Átadás gomb, az átadások listája -->
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Ha hibát találsz az átadás után, az <strong>Átadás visszavonása</strong> gombbal visszavonhatod a csomag utolsó átadását. A tételek újra Kontírozott státuszba kerülnek, és javítás után újra átadhatók. Csak az utolsó átadás vonható vissza.</p>
+</div>
+
+<h3 id="kuldes">Küldés a könyvelőnek</h3>
+
+<p>A csomag a bizonylatokkal együtt jelszóval védett ZIP-ként is elküldhető a könyvelőnek (<strong>Könyvelőnek küldés</strong>). Ehhez a könyvelő e-mail címének és az e-mail sablonnak meg kell lennie. Ha nincs, a rendszer jelzi: <em>Nincs könyvelő email cím vagy email sablon</em>.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Az exportfájl fejlécei rögzített magyar szövegek, nem függnek a felhasználó nyelvétől. A könyvelőprogram importjában erre a fejlécre állítják be az oszlopmegfeleltetést. Ne módosítsd a fejlécet kézzel.</p>
+</div>

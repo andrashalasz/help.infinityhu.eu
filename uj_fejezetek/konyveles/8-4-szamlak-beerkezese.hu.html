@@ -1,0 +1,89 @@
+<p>A havi munka első lépése: minden szállítói számlának be kell kerülnie a rendszerbe, mielőtt kontírozod. A számlák három úton érkeznek: a NAV-ból, e-mailben vagy kézi feltöltéssel. A rendszer a legtöbbet magától összekapcsolja.</p>
+
+<h2 id="hogyan-mukodik">Hogyan működik</h2>
+
+<ul>
+<li>A belföldi számla <strong>adatai a NAV-ból</strong> érkeznek. Ez gyakran a PDF előtt megtörténik.</li>
+<li>A rendszer a NAV-adatból azonnal <strong>nyitott szállítói számlát</strong> készít. Ha a szállító új, partnerként felkerül.</li>
+<li>A <strong>PDF-et</strong> a szállító adószáma és a számlaszám alapján automatikusan a szállítói számlához csatolja.</li>
+<li>A <strong>külföldi számla</strong> nincs a NAV-ban. Ebből az MI készít nyitott szállítói számlát (tervezetet), amit neked kell ellenőrizned.</li>
+</ul>
+
+<h2 id="nav-szamlak">NAV-számlák átvétele</h2>
+
+<p><strong>Könyvelés → Havi munka → NAV-számlák átvétele</strong>.</p>
+
+<p>Az oldalon a NAV-ba bejelentett, neked kiállított számlákat látod. Az <strong>Átvétel</strong> oszlop mutatja, mi történt a számlával. Ha <strong>Teendő</strong> áll ott, az ok is látszik.</p>
+
+<p>Gyakori okok: a szállító nem azonosítható, a NAV-ból nem jöttek tételek, ismeretlen a deviza, nincs aktív szállítói számlatömb, vagy egy tételnek nincs ÁFA-kódja.</p>
+
+<h3 id="kezi-atvetel">Kézi átvétel</h3>
+
+<ol>
+<li>Nyisd meg a számlát a listából.</li>
+<li>Kattints a <strong>Szállítói számlává alakítás</strong> gombra.</li>
+<li>A rendszer létrehozza a szállítói számlát, és a <strong>Szállítói számla</strong> hivatkozás ide visz.</li>
+</ol>
+
+<h3 id="automatikus-atvetel">Automatikus átvétel</h3>
+
+<p>Ha nem akarsz minden számlát kézzel átvenni, kapcsold be a <strong>Szállítói számla automatikusan a NAV-ból</strong> beállítást a <strong>Könyvelés → Beállítások → Általános beállítások → NAV bejövő számlák</strong> részen. A <strong>NAV-lekérdezés visszamenőleg (nap)</strong> mező megmondja, hány napra visszamenőleg kérdezzen le a rendszer, hogy egy kimaradt nap se vesszen el.</p>
+
+<!-- KÉP: A bejövő NAV-számlák listája az Átvétel oszloppal | /finance/invoice/nav-incoming-index | az Átvétel oszlop, egy „Teendő” sor az okával és egy átvett sor a Szállítói számla linkkel -->
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Az átvett számla tételeinek költségkategóriáját a rendszer kitölti: a termék kategóriájából, a szállító alapértelmezéséből, a korábbi hasonló tételekből, végül MI-javaslatból. A <em>Javasolt</em> jelölésű tételeket a Kontír ellenőrzésben hagyod jóvá (lásd <a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>).</p>
+</div>
+
+<h2 id="szamlafogado">Számlafogadó</h2>
+
+<p><strong>Könyvelés → Havi munka → Számlafogadó</strong>. (A menüpont a Pénzügy menüben is megtalálható.)</p>
+
+<p>Ide érkeznek a szállítói számlák képei: a számlafogadó postafiókba küldött vagy ide feltöltött PDF-ek. Három fül van:</p>
+
+<ul>
+<li><strong>Beérkezett fájlok</strong>: a fájlok szűrhetők (<strong>Feldolgozásra vár</strong>, <strong>Csatolva</strong>, <strong>Tervezet</strong>, <strong>Elutasítva</strong>, <strong>Mind</strong>).</li>
+<li><strong>Eltérés a NAV-adattól</strong>: a rögzített számla eltér a NAV-adattól vagy a számlaképtől.</li>
+<li><strong>Kép nélküli számlák</strong>: a hónap szállítói számlái, amelyekhez nincs csatolt számlakép.</li>
+</ul>
+
+<!-- KÉP: A Számlafogadó oldal a három füllel | /finance/invoice-inbox/index | a Beérkezett fájlok lista a szűrőkkel, a Számlák feltöltése kártya és a postafiók állapota -->
+
+<h3 id="feltoltes">Számla feltöltése</h3>
+
+<ol>
+<li>A <strong>Számlák feltöltése</strong> kártyán kattints a <strong>Fájlok kiválasztása</strong> gombra. PDF, JPG, PNG vagy NAV XML jó, egyszerre több is.</li>
+<li>Kattints a <strong>Feltöltés és feldolgozás</strong> gombra.</li>
+<li>A rendszer úgy dolgozza fel, mintha e-mailben érkezett volna.</li>
+</ol>
+
+<h3 id="postafiok">Számlafogadó postafiók</h3>
+
+<p>Hozz létre egy külön postafiókot a számláknak (például <em>szamla@cegneve.hu</em>), és add meg a szállítóknak. A <strong>Postafiók beállítása</strong> alatt add meg az <strong>IMAP szervert</strong>, a <strong>Portot</strong>, a <strong>Titkosítást</strong>, a <strong>Mappát</strong>, a <strong>Felhasználónevet</strong> és a <strong>Jelszót</strong>. Gmailnél és Microsoft 365-nél alkalmazásjelszó kell. A rendszer 15 percenként nézi az olvasatlan leveleket. A <strong>Lekérdezés most</strong> gombbal azonnal is lefuttathatod.</p>
+
+<h3 id="soronkenti-muveletek">Mit tehetsz egy fájllal</h3>
+
+<ul>
+<li><strong>Csatolás számlához</strong>: kijelölsz pontosan egy szállítói számlát, és a kép hozzá kerül.</li>
+<li><strong>Tervezet készítése (MI)</strong>: külföldi számlánál az MI kiolvassa az adatokat, és nyitott szállítói számlát készít.</li>
+<li><strong>Elutasítás</strong>: nem számla, vagy nem kell feldolgozni. Később a <strong>Visszaállítás</strong> gombbal visszahozhatod.</li>
+</ul>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A <strong>Tervezet készítése (MI)</strong> gombnál a fájl az MI-szolgáltatóhoz kerül. A rendszer ezt meg is kérdezi, mielőtt elindul. A kész tervezetet mindig nézd át, mielőtt kontírozod.</p>
+</div>
+
+<h2 id="elteres">Eltérés a NAV-adattól</h2>
+
+<p>Ha a rögzített számla szállítója, nettó, ÁFA, bruttó összege, devizája vagy teljesítési dátuma eltér a NAV-adattól, a számlán és a listában is megjelenik az <strong>Eltérés</strong> jelzés. Két lehetőséged van:</p>
+
+<ol>
+<li>Javítsd a számlát. A javított számla eltérése magától eltűnik.</li>
+<li>Ha a számla rendben van (például a NAV-ban volt hibás az adat), kattints a <strong>Rendben, ellenőriztem</strong> gombra.</li>
+</ol>
+
+<h2 id="kep-nelkuli">Kép nélküli számlák</h2>
+
+<p>A hónapban rögzített szállítói számlák, amelyekhez nincs csatolva a számla képe, a <strong>Kép nélküli számlák</strong> fülön látszanak. Az elektronikus számla nem szerepel itt. Töltsd fel a képet. Ha a szállító adószáma és a számlaszám olvasható, a kép magától a számlához kerül.</p>
+
+<p>Amikor minden számlához van kép, ezt látod: <em>A hónap minden szállítói számlájához van számlakép.</em></p>

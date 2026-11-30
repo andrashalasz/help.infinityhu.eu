@@ -1,0 +1,85 @@
+<p>A <strong>Könyvelés indítása</strong> varázsló végigvezet az alapbeállításokon. Egyszer kell végigmenned rajta, utána a havi munka megy magától. Nem kell egyben elvégezned: a rendszer megjegyzi, hol tartasz.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Beállítások → Könyvelés indítása</strong>. Amíg az alapbeállítások nincsenek készen, a főoldal Könyvelés fülén is látsz egy sávot: <strong>Könyvelés indítása: 3/8 lépés kész</strong>. A <strong>Folytatás</strong> gomb ide visz.</p>
+
+<!-- KÉP: A varázsló fő oldala a nyolc lépéssel | /booking/setup/index | a lépések sora Kész / Teendő / Kihagyva jelzéssel és a haladás (x/8 kész) -->
+
+<h2 id="lepesek">A nyolc lépés</h2>
+
+<p>Minden lépésnél három állapot lehet: <strong>Kész</strong>, <strong>Teendő</strong>, <strong>Kihagyva</strong>. A lépések között a <strong>Vissza</strong> és a <strong>Következő</strong> gombbal mozogsz.</p>
+
+<h3 id="ceg-alapadatai">1. Cég alapadatai</h3>
+
+<ol>
+<li>Válaszd ki, <strong>milyen gyakran adsz be ÁFA-bevallást</strong>. Havi esetén a határidő a következő hónap 20-a, negyedéves esetén a negyedévet követő hónap 20-a, éves esetén a következő év február 25-e.</li>
+<li>Ha alanyi adómentes vagy, válaszd a <strong>Nem vagyok ÁFA-alany</strong> lehetőséget. Ekkor nem kell ÁFA-számla és ÁFA-bevallás.</li>
+<li>Add meg az <strong>Üzleti év kezdete</strong> hónapot. A legtöbb cégnél január.</li>
+<li>Válaszd ki az <strong>Eredménykimutatás eljárását</strong>: <em>Összköltség-eljárás („A” változat)</em> vagy <em>Forgalmi költség eljárás („B” változat)</em>. Ha nem tudod, kérdezd meg a könyvelődet. Kisebb cégeknél az összköltség-eljárás a gyakoribb.</li>
+<li>Kattints a <strong>Mentés és tovább</strong> gombra.</li>
+</ol>
+
+<h3 id="szamlatukor">2. Számlatükör</h3>
+
+<p>Legalább 10 könyvelhető főkönyvi számra van szükség. Ha még nincs számlatükröd, kattints a <strong>Magyar számlatükör betöltése</strong> gombra, vagy töltsd be Excelből a könyvelőtől kapott listát. A részleteket a <a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a> fejezet írja le.</p>
+
+<h3 id="alapszamlak">3. Alapszámlák</h3>
+
+<p>A rendszernek tudnia kell, melyik számla a vevő, a szállító, a bank, a pénztár és az ÁFA. A tábla mutatja, megvan-e mindegyik:</p>
+
+<table class="erp-table">
+<thead><tr class="header"><th><strong>Mire kell</strong></th><th><strong>Szokásos szám</strong></th></tr></thead>
+<tbody>
+<tr class="odd"><td>Vevők</td><td>311</td></tr>
+<tr class="even"><td>Szállítók</td><td>454</td></tr>
+<tr class="odd"><td>Bankszámla</td><td>384</td></tr>
+<tr class="even"><td>Pénztár</td><td>381</td></tr>
+<tr class="odd"><td>Levonható ÁFA</td><td>466</td></tr>
+<tr class="even"><td>Fizetendő ÁFA</td><td>467</td></tr>
+</tbody>
+</table>
+
+<p>Ha egy sorban <strong>Hiányzik</strong> áll, nyisd meg a számlát a számlatükörben, és állítsd be a <strong>Csoport</strong> mezőt. Ezt olvassa a rendszer. Ha <em>Van ilyen számla, de nincs megadva a csoportja</em> üzenetet látsz, ugyanez a teendő.</p>
+
+<h3 id="kihagyhato">4–6. Költséghelyek, Tárgyi eszköz csoportok, Nyitó egyenlegek</h3>
+
+<p>Ezt a három lépést kihagyhatod:</p>
+
+<ul>
+<li><strong>Nem használok költséghelyet</strong>, ha nincs szükséged részleg, telephely vagy projekt szerinti bontásra.</li>
+<li><strong>Nincs tárgyi eszközöm</strong>, ha nincs nyilvántartott eszközöd.</li>
+<li><strong>Nem kell (új cég)</strong>, ha most alakult a cég, és nincs előző évi záró egyenleg.</li>
+</ul>
+
+<p>A <strong>Tárgyi eszköz csoportok</strong> lépésben az <strong>Alapcsoportok létrehozása</strong> gombbal egy kattintással felveheted a gyakori csoportokat. Például: Épületek 2%, Gépek, berendezések 14,5%, Számítástechnikai eszközök 33%, Járművek 20%, Irodai berendezések 14,5%, Szoftverek 33%. A kulcsok a társasági adótörvény szerintiek. A könyvelő bármikor átírhatja őket.</p>
+
+<p>A <strong>Nyitó egyenlegek</strong> lépésben töltsd be az előző év záró főkönyvi kivonatát Excelben (főkönyvi szám, megnevezés, tartozik, követel). Enélkül a mérleg nem a valós állapotot mutatja.</p>
+
+<h3 id="gazdasagi-ev">7. Gazdasági év</h3>
+
+<p>Az aktuális üzleti évhez két időszak kell: a <strong>Bizonylatok (analitika)</strong> és a <strong>Könyvelés (főkönyv)</strong>. Ha valamelyik mellett <strong>Hiányzik</strong> áll, kattints a <strong>Gazdasági év létrehozása</strong> gombra. Enélkül a hónapok nem zárhatók le.</p>
+
+<h3 id="automatizalas">8. Automatizálás</h3>
+
+<p>Kapcsold be, amit a rendszer végezzen el helyetted:</p>
+
+<ul>
+<li><strong>Szállítói számlák automatikusan a NAV-ból</strong>: a NAV-ba bejelentett számlákból magától szállítói számla lesz.</li>
+<li><strong>Automatikus banki párosítás</strong>: ha a közleményben szerepel a számlaszám, és az összeg és a partner is egyezik, a kiegyenlítés magától rögzül.</li>
+<li><strong>Új év automatikus nyitása</strong>: január 1-jén létrejön az új év időszaka.</li>
+<li><strong>Bizonylatok zárása az ÁFA-bevallás után</strong>: a határidő után a lezárt hónapba nem kerülhet új számla.</li>
+<li><strong>Könyvelés automatikus havi zárása</strong>: a hónap vége után megadott számú nappal lezárul a könyvelés, ha minden tétel kontírozott.</li>
+</ul>
+
+<p>Mentsd a <strong>Mentés, kész</strong> gombbal. Ha bizonytalan vagy, hagyd kikapcsolva. Később a <a href="/hu/8-10-beallitasok">Beállításoknál</a> bármikor bekapcsolhatod.</p>
+
+<!-- KÉP: Az Alapszámlák lépés a táblázattal | /booking/setup/index?step=accounts | a Mire kell / Szokásos szám / Számla a számlatükörben oszlop és a Megvan / Hiányzik jelzések -->
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Amikor minden lépés kész, a varázsló kiírja: <em>Minden lépés kész, indulhat a könyvelés.</em> A beállításokat később is módosíthatod itt vagy az Általános beállításoknál. A kihagyott lépést a <strong>Mégis megcsinálom</strong> gombbal veheted elő újra.</p>
+</div>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha az ÁFA-bevallás gyakoriságát rosszul adod meg, az E-ÁFA riport és a bizonylatok automatikus zárása is rossz időszakkal számol. Ha nem tudod, kérdezd meg a könyvelőt, vagy nézd meg a NAV online tárhelyén.</p>
+</div>

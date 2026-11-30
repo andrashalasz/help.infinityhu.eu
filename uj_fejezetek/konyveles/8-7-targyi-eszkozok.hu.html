@@ -1,0 +1,85 @@
+<p>A tárgyi eszköz (gép, jármű, ingatlan) árát nem egyszerre számolod el költségként, hanem a használat évei alatt, részletekben. Ezt hívjuk értékcsökkenésnek (écs). A rendszer az eszközökből magától főkönyvi tételeket készít: az aktiválást, a havi écs-t és a kivezetést.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Tárgyi eszközök</strong>: <strong>Tárgyi eszköz lista</strong>, <strong>Eszközcsoportok</strong>, <strong>Értékcsökkenés típusok</strong>, <strong>Mozgástípusok</strong>, <strong>Tárolóhelyek</strong>. A havi munkában az <strong>Értékcsökkenés</strong> menüpont ugyanezt a listát nyitja.</p>
+
+<!-- KÉP: A Tárgyi eszköz lista | /booking/tangible-device/index | a Bruttó érték, Nettó érték, Utolsó écs. oszlop és a fejléc gombjai: Értékcsökkenés elszámolása, Készletből, Nyitó eszközállomány betöltése -->
+
+<h2 id="elokeszites">Előkészítés: eszközcsoport</h2>
+
+<p>Az eszközcsoport adja meg az eszköz fajtáját, a főkönyvi számokat (<strong>Bruttó számla</strong>, <strong>Écs számla</strong>, <strong>Écs költségszámla</strong>) és az értékcsökkenés módját. A <strong>Könyvelés indítása</strong> varázslóban az <strong>Alapcsoportok létrehozása</strong> gombbal egy kattintással létrehozhatod a gyakori csoportokat (lásd <a href="/hu/8-2-konyveles-inditasa">8.2</a>). Az <strong>Értékcsökkenés típus</strong> lehet:</p>
+
+<ul>
+<li><strong>Lineáris</strong>: minden időszakban azonos összeg.</li>
+<li><strong>Lineáris periódusvezérlés</strong>: időszakonként eltérő szorzókkal.</li>
+<li><strong>Azonnali megszüntetés</strong>: a teljes érték a növekedés évében elszámolva (kisértékű eszköznél).</li>
+</ul>
+
+<h2 id="rogzites-szamlabol">Eszköz rögzítése szállítói számlából</h2>
+
+<p>Ez a leggyakoribb út: a beszerzési számlából lesz az eszköz.</p>
+
+<ol>
+<li>Nyisd meg a szállítói számlát.</li>
+<li>A tétel sorában kattints a <strong>Tárgyi eszköz</strong> gombra. Ha a tétel terméke tárgyi eszköz csoportú, vagy a kontírja 11–16-tal kezdődik, a gomb kiemelt, és a <em>Tárgyi eszköz cikk</em> jelzés áll mellette.</li>
+<li>A felugró ablakban válaszd ki az <strong>Eszközcsoport</strong>ot (ebből jön a fajta, a számlák és az écs módja), add meg a <strong>Megnevezés</strong>t és az <strong>Üzembe helyezés dátuma</strong>t. A <strong>Költséghely</strong> nem kötelező.</li>
+<li>Ha a soron több darab van, az <strong>Ebből tárgyi eszköz (db)</strong> mezőben add meg, hányat veszel fel eszközként.</li>
+<li>Kattints a <strong>Mentés</strong> gombra.</li>
+</ol>
+
+<!-- KÉP: A „Tárgyi eszközként rögzítés” felugró ablak | /booking/tangible-device/from-invoice-item?fii=1 | az Eszközcsoport, Megnevezés, Üzembe helyezés, Ebből tárgyi eszköz (db) mező, a Bekerülési érték és a kisértékű jelölőnégyzet -->
+
+<h3 id="darab-megosztas">Darab-megosztás</h3>
+
+<p>Egy számlasoron lehet 10 laptop: 5 továbbértékesítésre, 5 saját használatra. Adj meg <strong>5 db</strong> értéket. Az 5 db saját használatú laptop tárgyi eszköz lesz, a másik 5 normál tétel (készlet) marad. A maradékot később is felveheted. Az 5 db <strong>külön eszköz</strong> lesz, mindegyik saját leltári számmal. A leltári szám üresen automatikus: előtag, év, sorszám (például <em>TE-2026-0001</em>).</p>
+
+<h3 id="kisertek-eszkoz">Kisértékű eszköz</h3>
+
+<p>Ha az eszköz értéke legfeljebb 200 000 Ft, jelöld be az <strong>Egy összegben leírom (kisértékű eszköz, legfeljebb 200 000 Ft)</strong> négyzetet. Az eszköz értékét ekkor egy összegben írja le a rendszer, nem részletekben. A bonyolultabb esetekhez az <strong>Inkább a részletes űrlapon töltöm ki</strong> választás a teljes űrlapot nyitja.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A személygépkocsi ÁFA-ja nem vonható le. Ezért a <strong>Bekerülési érték</strong> a bruttó összeg lesz: egy 10 160 000 Ft bruttó autó aktiválása T 144 / K 455, ÁFA nélkül. Más eszköznél az érték a nettó összeg, az ÁFA külön, levonható ÁFA-ként megy.</p>
+</div>
+
+<h2 id="keszletbol">Eszköz felvétele készletből</h2>
+
+<p>Ha a készletben lévő árut saját használatra veszed ki (például egy korábban beszerzett laptopot), használd a <strong>Készletből</strong> gombot. A lista azokat a lezárt <em>Készletből átminősített tárgyi eszköz</em> raktármozgásokat mutatja, amelyekből még nem vettél fel eszközt.</p>
+
+<ol>
+<li>Előbb a <strong>Készlet → Raktármozgások</strong> menüben hozz létre egy <em>Készletből átminősített tárgyi eszköz</em> mozgást, és zárd le.</li>
+<li>A Tárgyi eszköz listán kattints a <strong>Készletből</strong> gombra.</li>
+<li>A sor végén kattints az <strong>Eszközként rögzítés</strong> gombra.</li>
+</ol>
+
+<p>Az érték a készletből kivett beszerzési érték (önköltség). A könyvelés: T bruttó számla (14x) / K készletszámla (26x). Ha nincs beszerzési előzmény, a raktármozgás tételének nettó értékét használja a rendszer. Ezt mentés előtt ellenőrizd.</p>
+
+<h2 id="nyito-allomany">Nyitó eszközállomány Excelből</h2>
+
+<p>Ha eddig máshol vezetted az eszközöket, egyszerre betöltheted őket. Kattints a <strong>Nyitó eszközállomány betöltése</strong> gombra, töltsd le a mintát, és töltsd ki soronként egy eszközzel. Az oszlopok: leltári szám (üresen automatikus), megnevezés, fajta, eszközcsoport kódja, beszerzés dátuma, bruttó érték, eddig elszámolt écs, költséghely kódja. Add meg a <strong>Fordulónap</strong>ot (eddig van elszámolva az écs), majd <strong>Betöltés</strong>. Ha bármelyik sor hibás, semmit nem tölt be a rendszer, és soronként megmutatja a hibát.</p>
+
+<h2 id="havi-ecs">Havi értékcsökkenés</h2>
+
+<p>Minden hónap 1-jén a rendszer magától elszámolja az előző hónap écs-jét. Kézzel is futtathatod: kattints az <strong>Értékcsökkenés elszámolása – {hónap}</strong> gombra, válaszd ki a <strong>Hónap</strong>ot, majd <strong>Elszámolás</strong>. Az már elszámolt eszközt kihagyja, ezért nyugodtan futtathatod többször is. A havi zárás lépése akkor kész, ha minden aktív eszköz utolsó elszámolt écs-je legalább a hónap utolsó napja.</p>
+
+<p>Példa: 3 számítógép nettó 1 200 000 Ft, 33%-os kulcs. Havi écs: 1 200 000 × 33% / 12 = <strong>33 000 Ft</strong> (T 571 / K 149). A 10 160 000 Ft-os autó 20%-kal: <strong>169 333 Ft</strong> havonta. A telek nem écs-zik, az épület 2%.</p>
+
+<h2 id="mozgasok">Mi történt az eszközzel?</h2>
+
+<p>Az eszköz adatlapján a <strong>Mi történt az eszközzel?</strong> részben három gyors művelet van:</p>
+
+<ul>
+<li><strong>Selejtezés</strong>: az eszköz kikerül a nyilvántartásból. Előtte az écs-t a selejtezés napjáig elszámolja a rendszer. Add meg a <strong>Selejtezési jegyzőkönyv száma</strong> mezőt.</li>
+<li><strong>Értékesítés</strong>: ugyanígy kivezeti az eszközt az <strong>Eladási ár</strong> megadásával. A vevői számlát a Számlázásban állítsd ki.</li>
+<li><strong>Értéknövelés</strong>: felújításnál, bővítésnél a bruttó érték nő a megadott <strong>Növekmény összege</strong>vel.</li>
+</ul>
+
+<h2 id="konyveles-ful">Könyvelés fül</h2>
+
+<p>Az eszköz adatlapjának <strong>Könyvelés</strong> fülén látod az eszköz főkönyvi tételeit: aktiválás, havi écs (T 57x / K 1x9), kivezetés. A <strong>Függő</strong> tétel hiányzó számlát vagy kontírt jelent. Állítsd be, majd kattints az <strong>Újraszámolás</strong> gombra. A <strong>Könyvelve</strong> tételek a kimutatásokban és az átadásban is megjelennek.</p>
+
+<!-- KÉP: Az eszköz adatlapja a Könyvelés füllel | /booking/tangible-device/update?id=1 | a főkönyvi tételek sorai (Főkönyvi dátum, Tétel, Tartozik, Követel, Összeg, Állapot), az Újraszámolás gomb -->
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Az eszköz fajtája (<strong>Gép, berendezés</strong>, <strong>Jármű</strong>, <strong>Ingatlan</strong>, <strong>Egyéb</strong>) határozza meg, milyen további adatot kér a rendszer: járműnél rendszámot és alvázszámot, ingatlannál helyrajzi számot és címet. Az eszközcsoport kiválasztásakor a fajta magától beállítódik.</p>
+</div>

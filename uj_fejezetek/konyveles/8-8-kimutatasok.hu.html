@@ -1,0 +1,70 @@
+<p>A kimutatások a kontírozott tételekből készülnek, élőben, a bizonylatokból számolva. Három kimutatás van: a <strong>Főkönyvi kivonat</strong> számlánként mutatja a forgalmat, az <strong>Eredménykimutatás</strong> a nyereséget, a <strong>Mérleg</strong> a vagyont.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A kimutatások <strong>előzetesek</strong>. A rendszerben rögzített bizonylatok kontírjából készülnek (számla, bank, pénztár, raktár, tárgyi eszköz). A bér, az elhatárolások és az évvégi zárás a könyvelőnél vannak, ezért a hivatalos beszámolót a könyvelő készíti.</p>
+</div>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Kimutatások</strong>. Az oldal tetején váltasz a három kimutatás között.</p>
+
+<!-- KÉP: A Kimutatások oldal a Főkönyvi kivonattal | /booking/financial-statement/index | a három fül (Főkönyvi kivonat, Eredménykimutatás, Mérleg), az időszak gombok és a kivonat oszlopai (Nyitó T/K, Forgalom T/K, Egyenleg) -->
+
+<h2 id="szurok">Az időszak és a szűrők</h2>
+
+<ol>
+<li>Válaszd ki az időszakot a gyors gombokkal: <strong>Idei év</strong>, <strong>Előző év</strong>, <strong>Tárgyhónap</strong>, <strong>Előző hónap</strong>. A Mérlegnél a <strong>Fordulónap</strong>ot adod meg.</li>
+<li>A <strong>További szűrők</strong> alatt szűrhetsz <strong>Költséghely</strong> és <strong>Projekt</strong> szerint. Így cégenként vagy részlegenként külön látod az eredményt.</li>
+<li>Kattints a <strong>Frissítés</strong> gombra.</li>
+</ol>
+
+<p>Egy sorra kattintva a <strong>Tételek megjelenítése</strong> megmutatja a mögötte lévő tételeket (főkönyvi dátum, bizonylat, megjegyzés). Az első 500 bizonylat látszik. Szűkítsd az időszakot a többihez. A kimutatások Excelbe is exportálhatók.</p>
+
+<h2 id="fokonyvi-kivonat">Főkönyvi kivonat</h2>
+
+<p>Főkönyvi számonként mutatja a <strong>Nyitó T</strong>, <strong>Nyitó K</strong>, <strong>Forgalom T</strong>, <strong>Forgalom K</strong> és <strong>Egyenleg</strong> oszlopot. A tartozik és a követel összesen megegyezik. Ha nem egyezik, valahol hibás a kontír, ezt a Kontír ellenőrzésben keresd. A kivonat nem főkönyvi számmal rendelkező tételeket a <strong>Főkönyvi szám nélkül</strong> sor mutatja.</p>
+
+<h2 id="eredmenykimutatas">Eredménykimutatás</h2>
+
+<p>Az eredménykimutatás eljárását a <a href="/hu/8-2-konyveles-inditasa">Könyvelés indításakor</a> vagy az <a href="/hu/8-10-beallitasok">Általános beállításoknál</a> választod: <strong>Összköltség-eljárás („A” változat)</strong>, a költségek fajtájuk szerint (anyag, bér, értékcsökkenés), vagy <strong>Forgalmi költség eljárás („B” változat)</strong>, a költségek funkció szerint. Az eljárást az oldalon az <strong>Eljárás módosítása</strong> hivatkozásra kattintva is átállíthatod.</p>
+
+<p>A <strong>Havi bontás</strong> jelölőnégyzettel az eredmény hónapokra bontva látszik. A főoldali <em>Könyvelés</em> fülön az <strong>A. Üzemi (üzleti) tevékenység eredménye</strong> és a <strong>C. Adózás előtti eredmény</strong> sor is látszik.</p>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Ha az oldal azt írja, hogy <em>Nem besorolt 5-ös, 8-as, 9-es számlák (nincsenek az eredményben)</em>, van olyan főkönyvi szám, amelyik egyik eredménykimutatás-sorba sem tartozik. Az összeg ilyenkor hiányzik az eredményből. Szólj a könyvelődnek, hogy sorolja be.</p>
+</div>
+
+<h2 id="merleg">Mérleg</h2>
+
+<p>A mérleg a megadott fordulónapra mutatja az <strong>Eszközök</strong> és a <strong>Források</strong> oldalt. A forrásoldalon a <strong>Tárgyévi eredmény (előzetes)</strong> is szerepel. A két oldal összege egyezik, ha minden rendben van.</p>
+
+<h2 id="nyito-egyenlegek">Nyitó egyenlegek</h2>
+
+<p>A mérleghez szükség van a nyitó egyenlegekre. Évente egyszer töltsd fel a könyvelő előző évi záró főkönyvi kivonatát.</p>
+
+<ol>
+<li>Kattints a <strong>Nyitó egyenlegek</strong> gombra (vagy a <strong>Nyitó egyenlegek betöltése (Excel a könyvelőtől)</strong> hivatkozásra).</li>
+<li>Válaszd ki az <strong>Év</strong>et.</li>
+<li>Töltsd le a <strong>Minta letöltése a számlatükörrel</strong> fájlt, ha nincs kéznél a könyvelői lista. A fájl oszlopai: főkönyvi szám, megnevezés, tartozik, követel. Az első sor a fejléc.</li>
+<li>Válaszd ki a fájlt (xlsx, xls vagy csv), majd kattints a <strong>Betöltés</strong> gombra.</li>
+</ol>
+
+<p>Csak az 1–4. számlaosztály számít. A betöltés az év korábbi nyitó egyenlegeit lecseréli. Ha már van betöltött egyenleg, ezt látod: <em>Erre az évre már 120 főkönyvi szám nyitó egyenlege be van töltve.</em></p>
+
+<!-- KÉP: A Nyitó egyenlegek betöltése ablak | /booking/financial-statement/opening-balance | az Év mező, a fájlválasztó, a Minta letöltése link és a Betöltés gomb -->
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Költséghelyre vagy projektre szűrve a nyitó egyenlegek nem számítanak, mert azoknak nincs költséghelyük. A szűrt mérleg ezért eltérhet az összesítettől.</p>
+</div>
+
+<h2 id="ellenorzes">A kimutatás nem stimmel?</h2>
+
+<ul>
+<li>Nézd meg, hogy van-e <strong>Normál</strong> (még nem kontírozott) tétel. Az <strong>A még nem ellenőrzött (Normál) tételekkel együtt</strong> jelölőnégyzettel ezeket is bevonhatod. A <strong>Javítás a Kontír ellenőrzésben</strong> hivatkozás a munkalistára visz.</li>
+<li>Ellenőrizd a <strong>nyitó egyenleget</strong>. Enélkül a mérleg nem a valós állapotot mutatja.</li>
+<li>Nézd meg a <strong>Főkönyvi szám nélkül</strong> sort.</li>
+</ul>
+
+<h2 id="pelda">Példa</h2>
+
+<p>Október, kereskedő cég, költséghely szerint szűrve. Árbevétel 3 000 000 Ft. Ráfordítás: bérleti díj 200 000 Ft, eladott áruk beszerzési értéke 2 000 000 Ft, értékcsökkenés 202 333 Ft. Az <strong>Adózás előtti eredmény</strong> 597 667 Ft.</p>

@@ -1,0 +1,84 @@
+<p>Az ÁFA-bevallás a NAV e-ÁFA rendszerében kódokból épül fel: minden számlatételnek kell egy <strong>E-ÁFA kód</strong>, vagyis egy ÁFA-kategória (például 27%-os belföldi beszerzés, fordított adózás, tárgyi mentes beszerzés). Kód nélküli tétel nem kerül be a riportba, ezért a bevallás hiányos lenne.</p>
+
+<p>Ez a fejezet a magyar ÁFA-szabályokra vonatkozik. Az E-ÁFA menüpontok csak magyar ügyfélnél látszanak.</p>
+
+<h2 id="hogyan-kapnak-kodot">Honnan kap kódot a tétel</h2>
+
+<p>A kódot a rendszer magától adja, amikor a számlát kiállítod vagy befogadod (lezárod). A döntés sorrendje:</p>
+
+<ol>
+<li>az <strong>E-ÁFA szabályok</strong> közül az illeszkedő szabály kódja;</li>
+<li>ha nincs szabály, a tétel főkönyvi számának alapértelmezett kódja;</li>
+<li>ha ez sincs, a tétel kód nélkül marad, és te kódolod kézzel.</li>
+</ol>
+
+<p>A kézzel választott kódot a szabályok soha nem írják felül.</p>
+
+<h2 id="szabalyok">E-ÁFA szabályok</h2>
+
+<p><strong>Könyvelés → Törzsadatok → E-ÁFA szabályok</strong>. A lista címe: <em>Automatikus E-ÁFA kódolás szabályai</em>.</p>
+
+<p>Egy szabály azt mondja: <em>ha a tétel ilyen irányú számlán van, a partner ilyen viszonylatú, az ÁFA-kulcs, az ÁFA-jogcím és a fajta ilyen, akkor ezt a kódot kapja</em>. Az üresen hagyott feltétel (<strong>Bármely</strong>) mindenre illeszkedik.</p>
+
+<table class="erp-table">
+<thead><tr class="header"><th><strong>Feltétel</strong></th><th><strong>Mit adhatsz meg</strong></th></tr></thead>
+<tbody>
+<tr class="odd"><td>Viszonylat</td><td>A partner országa szerint: <em>Belföld</em>, <em>EU</em>, <em>Harmadik ország</em>.</td></tr>
+<tr class="even"><td>ÁFA-kulcs</td><td>Például 27, 5 vagy 0. Üresen: bármely.</td></tr>
+<tr class="odd"><td>ÁFA-jogcím</td><td>Például TAM (tárgyi mentes), FAD (fordított adózás), KBAET (EU-s termékértékesítés).</td></tr>
+<tr class="even"><td>Fajta</td><td><em>Áru</em> vagy <em>Szolgáltatás</em>. Cikk nélküli tételre csak a <em>Bármely</em> illeszkedik.</td></tr>
+<tr class="odd"><td>Prioritás</td><td>Több illeszkedő szabály közül a nagyobb prioritású nyer. Egyenlő prioritásnál a pontosabb (több feltételt megadó) szabály nyer.</td></tr>
+<tr class="even"><td>Akkor ezt az E-ÁFA kódot kapja</td><td>A kimenet: az E-ÁFA kód.</td></tr>
+</tbody>
+</table>
+
+<p>Az első használatnál kattints az <strong>Alapszabályok betöltése</strong> gombra. Ez felveszi a gyakori magyar eseteket: belföldi 27/18/5%, EU-s és harmadik országbeli ügyletek, fordított adózás. A meglévő szabályokhoz nem nyúl. Saját szabályt a <strong>Létrehozás</strong> gombbal veszel fel.</p>
+
+<!-- KÉP: Az E-ÁFA szabályok listája | /finance/evat-rule/index | a szabálysorok a viszonylat, ÁFA-kulcs, jogcím, fajta, prioritás és kód oszlopokkal, az Alapszabályok betöltése gomb -->
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Ha a tételnek van főkönyvi száma, a szabály kódja csak a szám engedélyezett kódjai közül lehet. A számlatükörben az <strong>E-ÁFA hozzárendelés</strong> nézettel beállíthatod ezeket (<a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a>).</p>
+</div>
+
+<h2 id="tetelek">E-ÁFA tételek</h2>
+
+<p><strong>Könyvelés → Havi munka → E-ÁFA tételek</strong>. A lista címe: <em>E-ÁFA</em>.</p>
+
+<h3 id="kodolas">Így kódolod a kód nélküli tételeket</h3>
+
+<ol>
+<li>Állítsd be az időszakot: <strong>Időszak kezdete</strong> és <strong>Időszak vége</strong>. A <strong>Dátum alapja</strong> lehet <em>Teljesítés dátuma</em> vagy <em>Kiállítás dátuma</em>.</li>
+<li>Szűkíts a <strong>Nincs kód</strong> szűrővel, hogy csak a hiányosak maradjanak. Az <strong>Irány</strong> és a <strong>Számlaszám vagy tétel</strong> mezővel tovább szűkíthetsz.</li>
+<li>Kattints az <strong>Automatikus kódolás</strong> gombra. A rendszer a szabályok szerint kódolja a szűrt időszak kód nélküli tételeit.</li>
+<li>Ami megmaradt, annak válassz kódot a sorban az <strong>E-ÁFA kód</strong> mezőben. Ha kell, nyisd meg a számlát (<strong>Számla megnyitása</strong>).</li>
+</ol>
+
+<p>Egyszerre legfeljebb 2000 tételt néz át a rendszer. Ha több van, futtasd újra. A még nem kiállított (vázlat, jóváhagyásra váró) számlák tételei a kiállításkor kapnak kódot.</p>
+
+<!-- KÉP: Az E-ÁFA tételek lista a Nincs kód szűrővel | /finance/evat-item/index | a szűrősor, az Automatikus kódolás gomb és a kód nélküli tételek az E-ÁFA kód választóval -->
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A fordított adózású tételnél az ÁFA mindkét oldalon megjelenik. Ha például uniós szoftver-előfizetésre 100 000 Ft nettó és 27 000 Ft ÁFA jut, a tétel kódja az <em>EU-s szolgáltatás beszerzés</em> legyen. A rossz kód miatt a fizetendő és a levonható ÁFA sem stimmel.</p>
+</div>
+
+<h2 id="riport">E-ÁFA riport és ÁFA-bevallás</h2>
+
+<p><strong>Könyvelés → Havi munka → ÁFA-bevallás</strong>. A riport a bevallási időszak összesítése.</p>
+
+<ol>
+<li>Válaszd ki a <strong>Bevallási időszak</strong>ot és a <strong>Dátum alapját</strong>, majd kattints a <strong>Szűrés</strong> gombra.</li>
+<li>A riport kódonként mutatja az <strong>Időszak adóalap</strong> és az <strong>Időszak áfa</strong> összegét, alul pedig a <strong>Fizetendő áfa</strong>, a <strong>Levonható áfa</strong> és az <strong>Egyenleg</strong>: <em>befizetendő (+) / visszaigényelhető (−)</em> értéket.</li>
+<li>Ha kód nélküli tétel van, a riport figyelmeztet, és a <strong>Kód nélküli tételek megnyitása</strong> gomb oda visz. Előbb ezt rendezd.</li>
+<li>Vesd össze az összegeket a NAV-nál látható adatokkal. Az <strong>Excel export</strong> gombbal le is töltheted.</li>
+<li>Ha egyezik, add le a bevallást (vagy add át a könyvelődnek), majd a havi zárás listán jelöld a lépést <strong>Késznek</strong>.</li>
+</ol>
+
+<p>Az időszak a beállított bevallási gyakoriságból jön (havi, negyedéves, éves). A határidő havi és negyedéves esetén a következő hónap 20-a, éves esetén a következő év február 25-e.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A riportban nem szerepelnek a nyitott (még le nem zárt), újranyitott és jóváhagyásra váró számlák, a díjbekérők és a késedelmi díjszámlák. Bevallás előtt ellenőrizd, hogy minden számla le van zárva.</p>
+</div>
+
+<h2 id="pelda">Példa</h2>
+
+<p>Október, kereskedő cég. Fizetendő ÁFA: 810 000 Ft. Levonható ÁFA: 54 000 + 324 000 + 540 000 = 918 000 Ft. Az egyenleg 810 000 − 918 000 = <strong>−108 000 Ft</strong>, vagyis visszaigényelhető.</p>

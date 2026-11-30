@@ -1,0 +1,87 @@
+<p>A kontírozás megmondja, melyik főkönyvi számra kerül egy számla vagy bankmozgás összege. A rendszer ezt magától elvégzi. A te dolgod az, hogy a hibásakat kijavítsd, és a javításból szabályt csinálj, hogy legközelebb már jó legyen.</p>
+
+<h2 id="hogyan-donti-el">Hogyan dönti el a rendszer a számot</h2>
+
+<p>A számlatételhez a főkönyvi számot a rendszer ebben a sorrendben keresi. Az első találat nyer:</p>
+
+<ol>
+<li>az <strong>Auto kontírozás</strong> szabály, amelyik illeszkedik a tételre;</li>
+<li>a tételen megadott <strong>költségkategória</strong> főkönyvi száma;</li>
+<li>a <strong>Könyvelési beállítás (táblázat)</strong> cellája: a partner és a termék csoportja alapján;</li>
+<li>az <strong>alapértelmezett szám</strong> (Beállítások → Alapértelmezett főkönyvi számok).</li>
+</ol>
+
+<p>A tétel akkor lesz <strong>Kontírozott</strong>, ha a tartozik és a követel oldal egyenlege nulla, és minden sorban van főkönyvi szám. Ha bármelyik hiányzik, a tranzakció <strong>Normál</strong> státuszban marad, és javítani kell.</p>
+
+<h2 id="kontir-ellenorzes">Kontír ellenőrzés</h2>
+
+<p><strong>Könyvelés → Havi munka → Kontír ellenőrzés</strong>.</p>
+
+<p>Az oldalon csak a javítandó tételek vannak, bizonylatonként. Szűrhetsz: <strong>Mind</strong>, <strong>Normál</strong>, <strong>Alapértelmezett költségszámla</strong>. A <strong>Bizonylatszám</strong> mezővel keresni is tudsz. Ha nincs teendő, ezt látod: <em>Nincs teendő: minden könyvelendő tétel kontírozott.</em></p>
+
+<!-- KÉP: A Kontír ellenőrzés munkalista | /booking/posting-review/index | a bizonylatok listája a Kontír okok oszloppal, a „Beállítom” gomb és a „Szabály ebből” gomb -->
+
+<h3 id="javitas">Így javítod a hibás tételt</h3>
+
+<ol>
+<li>Nézd meg a <strong>Kontír okok</strong> oszlopot. Például: <em>2. sor: nincs költségkategória, az alapértelmezett költségszámlára került (5211)</em>, vagy <em>a(z) „Szoftver” költségkategóriához nincs főkönyvi szám</em>.</li>
+<li>Kattints az okra, vagy a <strong>Beállítom</strong> gombra. A rendszer oda visz, ahol a hibát javítani kell (költségkategória, folyószámla, tárgyi eszköz, E-ÁFA pozíció).</li>
+<li>Javítsd a hibát a forrásánál. Ne a tételt módosítsd.</li>
+<li>A törzsadat javítása után az érintett tételek <strong>automatikusan újrakontírozódnak</strong>. A listából eltűnnek.</li>
+</ol>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>A forrásnál javíts, ne a tételen. Ha egyszer beállítod a költségkategória főkönyvi számát, a szállító minden következő számlája is jól kontírozódik.</p>
+</div>
+
+<h3 id="szabaly-ebbol">Szabály ebből</h3>
+
+<p>Ha ugyanaz a hiba rendszeresen visszatér, kattints a <strong>Szabály ebből</strong> gombra a bizonylat sorában. A rendszer az adott bizonylatból kitölti a szabályt. Három lehetőséged van:</p>
+
+<ul>
+<li><strong>Táblázat cella (ajánlott)</strong>: a partner és a termék csoportjának metszéspontja kapja a főkönyvi számot. Ehhez a tételen kell lennie terméknek.</li>
+<li><strong>Szabály erre a partnerre</strong>: az adott partner minden bizonylata erre a számra megy.</li>
+<li><strong>Szabály erre a termékre</strong>: az adott termék minden tétele erre a számra megy.</li>
+</ul>
+
+<p>Válaszd ki a <strong>Sor</strong> típusát (<strong>Értékesítés (Bevétel sor)</strong> vagy <strong>Beszerzés (Költség sor)</strong>), a <strong>Főkönyvi szám</strong>t, szükség esetén az <strong>Ellenszámla</strong>t, majd kattints a <strong>Mentés és újrakontírozás</strong> gombra. A bizonylat azonnal újrakontírozódik.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>A tárgyi eszköz beszerzése nem költség. Ha a tétel terméke <em>Tárgyi eszköz</em> csoportú, a Kontír ellenőrzés a <strong>Tárgyi eszköz rögzítése</strong> gombot ajánlja. Ne szabállyal oldd meg: rögzítsd tárgyi eszközként (<a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a>).</p>
+</div>
+
+<h2 id="javasolt-kategoriak">Javasolt költségkategóriák</h2>
+
+<p>A szállítói számla tételeihez a rendszer költségkategóriát javasol: a szállító korábbi tételeiből vagy az MI-ből. Ezek a <strong>Javasolt költségkategóriák</strong> listában jelennek meg. Ha a javaslat jó, kattints a <strong>Jóváhagyás</strong> gombra. Ha nem, válassz másik kategóriát, és azt hagyd jóvá. A jóváhagyott kategória tanítja a következő javaslatokat.</p>
+
+<h2 id="tablazat">Könyvelési beállítás (táblázat)</h2>
+
+<p><strong>Könyvelés → Beállítások → Könyvelési beállítás (táblázat)</strong>.</p>
+
+<p>Egy kis táblázat: a sorok a <strong>Partnercsoportok</strong>, az oszlopok a <strong>Termékcsoportok</strong>. A metszéspontba kerül a főkönyvi szám. Két táblázat van: <strong>Értékesítés</strong> (a vevői számla Bevétel sora) és <strong>Beszerzés</strong> (a szállítói számla Költség sora). Így a számlán nem kell főkönyvi számot választanod.</p>
+
+<ul>
+<li>Partnercsoportok: <em>Belföldi</em>, <em>EU-s</em>, <em>Harmadik országbeli</em>. Ha a partnernél nincs csoport, a címe országa dönt.</li>
+<li>Termékcsoportok: <em>Áru</em>, <em>Szolgáltatás</em>, <em>Anyag</em>, <em>Közvetített szolgáltatás</em>, <em>Tárgyi eszköz</em>. Ha a terméknél nincs csoport, a típusa dönt.</li>
+<li>Az üres cella (<em>— alapértelmezett —</em>) az alapértelmezett számot jelenti.</li>
+<li>A <strong>Tárgyi eszköz</strong> oszlop cellája <strong>Aktiválás</strong>: itt nem költségre, hanem tárgyi eszközre kell menni.</li>
+</ul>
+
+<!-- KÉP: A Könyvelési beállítás táblázat a partner- és termékcsoportokkal | /booking/posting-setup/index | a Belföldi / EU-s / Harmadik országbeli sorok, az Áru / Szolgáltatás / Anyag oszlopok, a kitöltött és üres cellák -->
+
+<h2 id="autokontir">Auto kontírozás szabályok</h2>
+
+<p><strong>Könyvelés → Beállítások → Auto kontírozás</strong>.</p>
+
+<p>Ha a táblázat kevés, részletes szabályokat is felvehetsz. A szabálynál megadod a <strong>Fő számla</strong> és az <strong>Ellenszámla</strong> (vevő/szállító, bank, pénztár sorra) számát. A feltételek között szerepelhet <strong>Partner</strong> (üresen: <em>Bármely partner</em>) és a <strong>További feltételek</strong>. Ha több szabály illeszkedik, a <strong>Sorrend</strong> mezőben a kisebb szám nyer. A szabályok módosításakor a már meglévő tételeket az <strong>Autokontírozás végrehajtása</strong> gomb kontírozza újra.</p>
+
+<h2 id="peldak">Példák</h2>
+
+<table class="erp-table">
+<thead><tr class="header"><th><strong>Bizonylat</strong></th><th><strong>Kontír (T / K)</strong></th></tr></thead>
+<tbody>
+<tr class="odd"><td>Irodabérlet szállítói számla: nettó 200 000 Ft, ÁFA 54 000 Ft</td><td>T 522 / K 454; T 4661 / K 454</td></tr>
+<tr class="even"><td>Áru beszerzés: nettó 2 000 000 Ft, ÁFA 540 000 Ft</td><td>T 261 / K 454; T 4661 / K 454</td></tr>
+<tr class="odd"><td>Vevői számla: nettó 3 000 000 Ft, ÁFA 810 000 Ft</td><td>T 311 / K 911; T 311 / K 467</td></tr>
+</tbody>
+</table>

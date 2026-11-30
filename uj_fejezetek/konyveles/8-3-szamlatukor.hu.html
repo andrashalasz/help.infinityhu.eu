@@ -1,0 +1,66 @@
+<p>A számlatükör a főkönyvi számok listája. Minden könyvelési tétel ezek valamelyikére kerül, és ezekből áll össze a főkönyvi kivonat, az eredménykimutatás és a mérleg. A számlatükröt általában a könyvelő állítja be. Neked ritkán kell módosítanod.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Törzsadatok → Számlatükör</strong>. Ugyanezen az oldalon van a <strong>Költséghelyek</strong> listája is.</p>
+
+<!-- KÉP: A számlatükör lista az Aktív számok nézettel | /booking/main-book-core/index?type=1 | a Szám, Megnevezés, Könyvelhető, Gyűjtő, Aktív, Egyenleg (idei) és E-ÁFA oszlop, a fa szerkezetű behúzás -->
+
+<h2 id="magyar-szamlatukor">A magyar számlatükör betöltése</h2>
+
+<p>Nem kell nulláról felépítened. A rendszer tartalmazza a teljes magyar számlatükröt (1–9. számlaosztály). A betöltés után csak azokat a számokat kapcsolod be, amelyeket a cég tényleg használ. A legördülő listákban csak az aktív számok jelennek meg, így nem vész el a lényeg a sok szám között.</p>
+
+<ol>
+<li>Nyisd meg a <strong>Számlatükör</strong> oldalt.</li>
+<li>Kattints a <strong>Magyar számlatükör betöltése</strong> gombra.</li>
+<li>Erősítsd meg a kérdést (<em>Betöltöd a magyar számlatükör hiányzó számait? Inaktívan kerülnek be, a meglévő számaidat nem módosítjuk.</em>), majd kattints a <strong>Betöltés</strong> gombra.</li>
+<li>Válts a <strong>Teljes számlatükör</strong> nézetre. Itt látod az inaktív számokat is.</li>
+<li>Az <strong>Aktív</strong> oszlop kapcsolójával kapcsold be a használt számokat.</li>
+</ol>
+
+<p>A betöltés csak a hiányzó számokat veszi fel. A meglévőket nem nevezi át és nem módosítja, ezért nyugodtan futtathatod újra. Ha később a sablon új számokat kap, a <strong>Hiányzó sablonszámok betöltése (n)</strong> gomb hozza be őket.</p>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>A sablont érdemes átnézetni a könyvelőddel. Ő tudja, melyik számokat használja a cég, és melyiket nem.</p>
+</div>
+
+<h2 id="aktivalas">Számok be- és kikapcsolása</h2>
+
+<ul>
+<li>Számot bekapcsolva a szülő számok is bekapcsolnak, mert egy aktív szám szülője nem lehet inaktív.</li>
+<li>Kikapcsoláskor az alszámlák is kikapcsolnak.</li>
+<li>Ha a számot vagy egy alszámláját már használják (kontírtétel, költségkategória, eszközcsoport, nyitó egyenleg vagy más), a kikapcsolás nem megy. A rendszer megmondja, hol használják.</li>
+</ul>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha egy szám valamiért nem kapcsolható ki, ne törölj körülötte semmit. Előbb cseréld le a szám használatát (például a költségkategóriánál), utána kapcsold ki.</p>
+</div>
+
+<h2 id="uj-szam">Új főkönyvi szám felvétele</h2>
+
+<ol>
+<li>Kattints a <strong>Létrehozás</strong> gombra.</li>
+<li>Add meg a <strong>Főkönyvi szám</strong> és a <strong>Megnevezés</strong> mezőt.</li>
+<li>Válaszd ki a szülőt és a <strong>Csoport</strong> mezőt (például bank, pénztár, ÁFA, tárgyi bruttó, tárgyi écs). A rendszer ebből tudja, mire való a számla.</li>
+<li>Jelöld, hogy <strong>Könyvelhető</strong> vagy <strong>Gyűjtő</strong> számla-e. Könyvelni csak a könyvelhető számlára lehet. A gyűjtő számla az alszámlákat fogja össze.</li>
+</ol>
+
+<p>A számlatükör fa szerkezetű: a gyűjtő számlák alatt vannak a könyvelhető alszámlák.</p>
+
+<h2 id="betoltes-excelbol">Betöltés Excelből</h2>
+
+<p>Ha a könyvelőtől kapott listát szeretnéd használni, töltsd be fájlból. Kattints a <strong>Tallózás</strong> gombra, válaszd ki a fájlt, majd <strong>Betöltés</strong>. A betöltő fájl mintája a felületről letölthető.</p>
+
+<h2 id="egyenleg">Egyenleg az oldalon</h2>
+
+<p>Az <strong>Egyenleg (idei)</strong> oszlop az idei egyenleget mutatja számlánként. A számra kattintva a <strong>Főkönyvi kivonat</strong> nyílik meg. Az oszlopot csak akkor látod, ha van jogosultságod a kimutatásokhoz.</p>
+
+<h2 id="evat-hozzarendeles">E-ÁFA hozzárendelés</h2>
+
+<p>Az <strong>E-ÁFA hozzárendelés</strong> gombbal soronként beállíthatod a könyvelhető számok alapértelmezett E-ÁFA kódját, az engedélyezett kódokat és az ÁFA-oldalt. Ez magyar ügyfélnél jelenik meg. Hogyan használja a rendszer: lásd a <a href="/hu/8-6-e-afa">8.6 E-ÁFA</a> fejezetet.</p>
+
+<h2 id="koltseghelyek">Költséghelyek</h2>
+
+<p>A költséghely megmutatja, hol keletkezett a költség: melyik részlegnél, telephelyen vagy projekten. Az <strong>Új költséghely</strong> űrlapon a <strong>Költséghely kódja</strong> és a <strong>Megnevezés</strong> a kötelező. Ha a forgalmi költség eljárású eredménykimutatást használod, a költséghelynél meg kell adnod a funkciót is (közvetlen, értékesítési, igazgatási). Üresen az egyéb általános költség közé kerül.</p>
+
+<!-- KÉP: Az Új költséghely űrlap | /booking/main-book-core/create?type=2 | a Költséghely kódja, Megnevezés és a funkció mező a súgószöveggel -->

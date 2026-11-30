@@ -1,0 +1,73 @@
+<p>Az általános beállítások azt szabályozzák, mit végezzen el a rendszer magától, és hova kontírozzon, ha nincs pontosabb szabály. A legtöbbet egyszer kell beállítanod, a <a href="/hu/8-2-konyveles-inditasa">Könyvelés indítása</a> varázsló pedig ezek nagy részét végigvezet.</p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Beállítások → Általános beállítások</strong>. Az oldal tetején a <strong>Beállítási ellenőrzőlista</strong> mutatja, mi hiányzik a kontírozáshoz: <em>Számlatükör</em>, <em>Bank/pénztár</em>, <em>Költségkategóriák</em>, <em>Alapértelmezett számlák</em>, <em>Kontír részletek</em>. A narancs elemre kattintva oda jutsz, ahol pótolni kell.</p>
+
+<!-- KÉP: Az Általános beállítások oldal a Beállítási ellenőrzőlistával | /booking/booking-setting/index | az ellenőrzőlista narancs és zöld elemei, alatta a szekciók (Alapértelmezett főkönyvi számok, NAV bejövő számlák) -->
+
+<h2 id="alap-fokonyvi">Alapértelmezett főkönyvi számok</h2>
+
+<p>A kontírozás ezeket használja, ha a sorhoz nincs szabály, költségkategória vagy folyószámla szerinti főkönyvi szám. Négy számot adsz meg: <strong>Vevő</strong>, <strong>Szállító</strong>, <strong>Árbevétel</strong>, <strong>Költség</strong>. Csak könyvelhető számla választható.</p>
+
+<h2 id="afa-es-uzleti-ev">ÁFA és üzleti év</h2>
+
+<ul>
+<li><strong>Áfabevallás gyakorisága</strong>: ebből számolódik az E-ÁFA riport időszaka és a bevallás határideje.</li>
+<li><strong>Nem ÁFA-alany (alanyi adómentes)</strong>: ha bejelölöd, a rendszer nem kér ÁFA-számlát és ÁFA-bevallást.</li>
+<li><strong>Üzleti év kezdete</strong>: az üzleti év első hónapja. Naptári évnél január.</li>
+</ul>
+
+<h2 id="koltsegkategoria">Költségkategória</h2>
+
+<ul>
+<li><strong>Költségkategória kötelező a szállítói számlatételen</strong>: bekapcsolva a tétel kategória nélkül nem menthető. Kikapcsolva a tétel az alapértelmezett költségszámlára kerül, és megjelenik a Kontír ellenőrzésben.</li>
+<li><strong>Költségkategória automatikus javaslata</strong>: kikapcsolva csak a termék kategóriája töltődik ki, a többit kézzel kell választani.</li>
+<li><strong>MI-javaslat használata</strong>: ha sem a termék, sem a szállító, sem az előzmények nem adnak kategóriát, az MI a tétel megnevezéséből választ.</li>
+</ul>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Az MI-javaslatnál a tétel megnevezése és a szállító neve az MI-szolgáltatóhoz kerül. Kapcsold be, ha ez megfelel az adatkezelési szabályaiteknek.</p>
+</div>
+
+<h2 id="nav-szamlak">NAV bejövő számlák</h2>
+
+<ul>
+<li><strong>Szállítói számla automatikusan a NAV-ból</strong>: bekapcsolva a NAV-ból érkező számlából azonnal nyitott szállítói számla lesz.</li>
+<li><strong>NAV-lekérdezés visszamenőleg (nap)</strong>: ennyi napra visszamenőleg kérdezi le a NAV-ot, hogy egy kimaradt nap se vesszen el.</li>
+</ul>
+
+<p>A <strong>Számlafogadó postafiók</strong> kártyán látod, be van-e állítva a postafiók. A <strong>Beállítás a Számlafogadóban</strong> hivatkozás oda visz. A részletek a <a href="/hu/8-4-szamlak-beerkezese">8.4 Számlák beérkezése</a> fejezetben vannak.</p>
+
+<h2 id="banki-parositas">Banki párosítás</h2>
+
+<p>Az <strong>Automatikus banki párosítás</strong> bekapcsolva a bankkivonat importja és a banki szinkron után a biztos találat kiegyenlítése magától rögzül. Biztos a találat, ha a számlaszám szerepel a közleményben, a partner és a nyitott tartozás pontosan egyezik, és a pénznem ugyanaz. Minden más javaslat marad. Az automatikusan párosított tételt a bankkivonatnál egy kattintással visszavonhatod.</p>
+
+<h2 id="idoszakzaras">Időszakzárás</h2>
+
+<p>Itt kapcsolod be az <strong>Új év automatikus nyitása</strong>, a <strong>Bizonylatok automatikus zárása</strong> és a <strong>Könyvelés automatikus zárása</strong> beállítást. Az utóbbinál a <strong>Könyvelés zárása a hónap vége után (nap)</strong> mező adja meg, hányadik napon zárjon. Az automatika naponta fut. A részleteket lásd a <a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a> fejezetben.</p>
+
+<h2 id="kimutatasok-es-eszkozok">Kimutatások és tárgyi eszközök</h2>
+
+<ul>
+<li><strong>Eredménykimutatás eljárása</strong>: <em>Összköltség-eljárás („A” változat)</em> vagy <em>Forgalmi költség eljárás („B” változat)</em>. Az utóbbihoz a költséghelyeknél meg kell adni a funkciót.</li>
+<li><strong>Leltári szám előtagja</strong>: ha a leltári számot üresen hagyod, a rendszer adja: előtag-év-sorszám, például <em>TE-2026-0001</em>.</li>
+</ul>
+
+<!-- KÉP: Az Időszakzárás és a Banki párosítás szekció | /booking/booking-setting/index | a három időszakzárási kapcsoló, a „Könyvelés zárása a hónap vége után (nap)” mező és az Automatikus banki párosítás kapcsoló a súgószövegekkel -->
+
+<h2 id="alapbizonylatok">Költséghely és projekt az alapbizonylatokon</h2>
+
+<p>Az általános beállítások végén bizonylattípusonként (kimenő számla, bejövő számla, pénztár, raktármozgás, leltár, selejtezés, szállítás, szerviz, ajánlat, megrendelés, beszerzés) megadhatod, hogy a bizonylat létrehozásakor megadható legyen-e <strong>Költséghely</strong> és <strong>Projekt (munkaszám)</strong>, és lehet-e hozzájuk alapértelmezett értéket rendelni.</p>
+
+<h2 id="tovabbi-beallitasok">További beállítások a menüben</h2>
+
+<ul>
+<li><strong>Auto kontírozás</strong>: részletes kontírozási szabályok (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>).</li>
+<li><strong>Könyvelési beállítás (táblázat)</strong>: a partner- és termékcsoportok szerinti főkönyvi számok (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>).</li>
+<li><strong>Kontír részletek</strong>: megadhatod, melyik bizonylattípust vonja a rendszer automatikus kontírozás alá.</li>
+</ul>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Ha nem vagy biztos egy beállításban, hagyd az alapértelmezettet. A rendszer a hiányzó beállításokat az ellenőrzőlistán jelzi, és a havi zárás sem engedi elfelejteni őket.</p>
+</div>
