@@ -16,6 +16,7 @@ A belső linkek `/hu/<slug>` formában hivatkoznak egymásra.
 | 8-8-kimutatasok.hu.html | `8-8-kimutatasok` | 8.8 Kimutatások | új (a régi `8-4-fokonyv` lekérdező része is ide került) | `booking/financial-statement/index`, `booking/financial-statement/opening-balance`, `booking/financial-statement/lines` |
 | 8-9-idoszakzaras-es-atadas.hu.html | `8-9-idoszakzaras-es-atadas` | 8.9 Időszakzárás és átadás | `8-2-gazdasagi-idoszakok` | `booking/economic-period/index`, `booking/economic-period/monthly`, `booking/economic-period/create`, `booking/economic-period/update`, `finance/finance-package/index`, `finance/finance-package/view`, `finance/finance-package/create`, `finance/finance-package/update` |
 | 8-10-beallitasok.hu.html | `8-10-beallitasok` | 8.10 Beállítások | `8-1-beallitasok` | `booking/booking-setting/index` (a nézet fájlja `update.php`, de az action az `index`) |
+| 8-11-adatbetoltes.hu.html | `8-11-adatbetoltes` | 8.11 Adatbetöltés | új | `booking/setup/data-import` |
 
 ## Megszűnő régi slugok
 

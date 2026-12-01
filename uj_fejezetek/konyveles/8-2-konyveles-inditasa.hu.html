@@ -2,7 +2,17 @@
 
 <h2 id="hol-talalod">Hol találod</h2>
 
-<p><strong>Könyvelés → Beállítások → Könyvelés indítása</strong>. Amíg az alapbeállítások nincsenek készen, a főoldal Könyvelés fülén is látsz egy sávot: <strong>Könyvelés indítása: 3/8 lépés kész</strong>. A <strong>Folytatás</strong> gomb ide visz.</p>
+<p><strong>Könyvelés → Beállítások → Könyvelés indítása</strong>. Amíg az alapbeállítások nincsenek készen, a főoldal Könyvelés fülén is látsz egy sávot: <strong>Könyvelés indítása: 5/8 lépés kész</strong>. A <strong>Folytatás</strong> gomb ide visz. Az <strong>Általános beállítások</strong> oldalon a <strong>Magyar könyvelés bekapcsolva</strong> kapcsoló alatt a <strong>Könyvelés indítása varázsló</strong> hivatkozás is ide mutat.</p>
+
+<h2 id="magyar-konyveles">Magyar könyvelés bekapcsolása</h2>
+
+<p>A havi zárás lista, az automatikus kontírozás, az E-ÁFA automatika és a NAV bejövő számlák csak bekapcsolt <strong>Magyar könyvelés</strong> mellett működnek. A beállítás alapértelmezetten <strong>Nem</strong> minden cégnél. <strong>A varázsló első lépése, a Cég alapadatai bekapcsolja.</strong> Ha a számlakiállító cég nem magyar, a modul bekapcsolt állapotban is a régi módon működik. A kapcsolót kézzel az <strong>Általános beállítások</strong> tetején is átállíthatod (<a href="/hu/8-10-beallitasok">8.10 Beállítások</a>).</p>
+
+<h2 id="gyorsabban">Gyorsabban: Magyar alapcsomag és Adatbetöltés</h2>
+
+<p>A varázsló tetején egy <strong>Gyorsabban: Magyar alapcsomag és betöltés Excelből</strong> kártya áll két gombbal. A <strong>Magyar alapcsomag betöltése</strong> egy kattintással felveszi azt, ami minden magyar cégnél közös: a számlatükröt, az eszközcsoportokat, az E-ÁFA szabályokat, a könyvelési táblázatot és a költségkategóriákat. Az <strong>Adatbetöltés</strong> gomb az Excel-betöltő oldalra visz, ahol a többit mintafájlból töltheted be. Mindkettőt a <a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a> fejezet írja le.
+
+</p>
 
 <!-- KÉP: A varázsló fő oldala a nyolc lépéssel | /booking/setup/index | a lépések sora Kész / Teendő / Kihagyva jelzéssel és a haladás (x/8 kész) -->
 
@@ -17,12 +27,12 @@
 <li>Ha alanyi adómentes vagy, válaszd a <strong>Nem vagyok ÁFA-alany</strong> lehetőséget. Ekkor nem kell ÁFA-számla és ÁFA-bevallás.</li>
 <li>Add meg az <strong>Üzleti év kezdete</strong> hónapot. A legtöbb cégnél január.</li>
 <li>Válaszd ki az <strong>Eredménykimutatás eljárását</strong>: <em>Összköltség-eljárás („A” változat)</em> vagy <em>Forgalmi költség eljárás („B” változat)</em>. Ha nem tudod, kérdezd meg a könyvelődet. Kisebb cégeknél az összköltség-eljárás a gyakoribb.</li>
-<li>Kattints a <strong>Mentés és tovább</strong> gombra.</li>
+<li>Kattints a <strong>Mentés és tovább</strong> gombra. Ezzel bekapcsol a <strong>Magyar könyvelés</strong> is.</li>
 </ol>
 
 <h3 id="szamlatukor">2. Számlatükör</h3>
 
-<p>Legalább 10 könyvelhető főkönyvi számra van szükség. Ha még nincs számlatükröd, kattints a <strong>Magyar számlatükör betöltése</strong> gombra, vagy töltsd be Excelből a könyvelőtől kapott listát. A részleteket a <a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a> fejezet írja le.</p>
+<p>Legalább 10 könyvelhető főkönyvi számra van szükség. Ha még nincs számlatükröd, kattints a <strong>Magyar számlatükör betöltése</strong> gombra, vagy a <strong>Betöltés Excelből</strong> gombbal töltsd be a könyvelőtől kapott listát. A <strong>Magyar alapcsomag</strong> is felveszi a számlatükröt, és bekapcsolja a gyakran használt számokat. A technikai költségszámla (5299) a számlatükör része. A részleteket a <a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a> fejezet írja le.</p>
 
 <h3 id="alapszamlak">3. Alapszámlák</h3>
 
@@ -54,7 +64,7 @@
 
 <p>A <strong>Tárgyi eszköz csoportok</strong> lépésben az <strong>Alapcsoportok létrehozása</strong> gombbal egy kattintással felveheted a gyakori csoportokat. Például: Épületek 2%, Gépek, berendezések 14,5%, Számítástechnikai eszközök 33%, Járművek 20%, Irodai berendezések 14,5%, Szoftverek 33%. A kulcsok a társasági adótörvény szerintiek. A könyvelő bármikor átírhatja őket.</p>
 
-<p>A <strong>Nyitó egyenlegek</strong> lépésben töltsd be az előző év záró főkönyvi kivonatát Excelben (főkönyvi szám, megnevezés, tartozik, követel). Enélkül a mérleg nem a valós állapotot mutatja.</p>
+<p>A <strong>Nyitó egyenlegek</strong> lépésben töltsd be az előző év záró főkönyvi kivonatát Excelben (főkönyvi szám, megnevezés, tartozik, követel). Enélkül a mérleg nem a valós állapotot mutatja. A mintafájlt és a betöltés menetét a <a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a> fejezetben találod.</p>
 
 <h3 id="gazdasagi-ev">7. Gazdasági év</h3>
 
@@ -65,7 +75,7 @@
 <p>Kapcsold be, amit a rendszer végezzen el helyetted:</p>
 
 <ul>
-<li><strong>Szállítói számlák automatikusan a NAV-ból</strong>: a NAV-ba bejelentett számlákból magától szállítói számla lesz.</li>
+<li><strong>Szállítói számla automatikusan a NAV-ból</strong>: a NAV-ba bejelentett számlákból magától szállítói számla lesz.</li>
 <li><strong>Automatikus banki párosítás</strong>: ha a közleményben szerepel a számlaszám, és az összeg és a partner is egyezik, a kiegyenlítés magától rögzül.</li>
 <li><strong>Új év automatikus nyitása</strong>: január 1-jén létrejön az új év időszaka.</li>
 <li><strong>Bizonylatok zárása az ÁFA-bevallás után</strong>: a határidő után a lezárt hónapba nem kerülhet új számla.</li>
@@ -77,7 +87,7 @@
 <!-- KÉP: Az Alapszámlák lépés a táblázattal | /booking/setup/index?step=accounts | a Mire kell / Szokásos szám / Számla a számlatükörben oszlop és a Megvan / Hiányzik jelzések -->
 
 <div class="call tip"><strong>Tipp</strong>
-<p>Amikor minden lépés kész, a varázsló kiírja: <em>Minden lépés kész, indulhat a könyvelés.</em> A beállításokat később is módosíthatod itt vagy az Általános beállításoknál. A kihagyott lépést a <strong>Mégis megcsinálom</strong> gombbal veheted elő újra.</p>
+<p>Amikor minden lépés kész, a varázsló kiírja: <em>Minden lépés kész, indulhat a könyvelés.</em> Az alapcsomag semmit nem ír felül, és bármikor újra futtatható. A beállításokat később is módosíthatod itt vagy az Általános beállításoknál. A kihagyott lépést a <strong>Mégis megcsinálom</strong> gombbal veheted elő újra.</p>
 </div>
 
 <div class="call warn"><strong>Figyelem</strong>

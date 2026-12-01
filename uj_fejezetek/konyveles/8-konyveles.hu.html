@@ -2,6 +2,17 @@
 
 <p>A modul <strong>nem helyettesíti a könyvelőt</strong>. A bérek, az elhatárolások és az évzárás a könyvelőnél maradnak. A rendszer viszont rendben tartja az adatokat, így a könyvelőnek nincs mit visszakérdeznie.</p>
 
+<h2 id="magyar-konyveles">A „Magyar könyvelés bekapcsolva” kapcsoló</h2>
+
+<p>A modul magyar automatikái csak akkor működnek, ha be van kapcsolva a <strong>Magyar könyvelés bekapcsolva</strong> beállítás. Ide tartozik a havi zárás ellenőrzőlista, az automatikus kontírozás, az E-ÁFA automatika, a NAV bejövő számlák és az újabb oldalak (például az Adatbetöltés). A kapcsoló a <strong>Könyvelés → Beállítások → Általános beállítások</strong> oldal tetején van.</p>
+
+<ul>
+<li>Alapértelmezetten minden cégnél <strong>Nem</strong>.</li>
+<li>Kikapcsolva a modul úgy működik, mint korábban.</li>
+<li>Akkor is a régi módon működik, ha a számlakiállító (vagyis a saját céged) nem magyar.</li>
+<li>A <strong>Könyvelés indítása</strong> varázsló első lépése bekapcsolja. A beállítást bármikor átállíthatod.</li>
+</ul>
+
 <!-- KÉP: A Könyvelés fül a főoldalon, a Havi zárás lépéslistával | /site/index?tab=booking | a lépéssor pipákkal, a „Most ez jön” jelzéssel és a hónapváltó nyilakkal -->
 
 <h2 id="hogyan-epul-fel">Hogyan épül fel</h2>
@@ -11,29 +22,29 @@
 <ul>
 <li><strong>Áttekintés</strong>: a főoldal Könyvelés füle, a havi zárás lépéseivel és az év eredményével.</li>
 <li><strong>Havi munka</strong>: a hónap lépései sorban, minden lépés a saját oldalára visz.</li>
-<li><strong>Kimutatások</strong>: Főkönyvi kivonat, Eredménykimutatás, Mérleg.</li>
+<li><strong>Kimutatások</strong>: Főkönyvi kivonat, Eredménykimutatás, Mérleg. Ugyanezt az oldalt nyitja a Könyvelés menü alatt közvetlenül álló <strong>Főkönyvi kivonat, eredmény, mérleg</strong> menüpont is.</li>
 <li><strong>Tárgyi eszközök</strong>: eszközök, eszközcsoportok, értékcsökkenés típusok, mozgástípusok, tárolóhelyek.</li>
-<li><strong>Törzsadatok</strong>: Számlatükör, Költséghelyek, E-ÁFA kódok és szabályok.</li>
+<li><strong>Törzsadatok</strong>: Számlatükör, Költséghelyek, E-ÁFA kódok és szabályok, Adatbetöltés.</li>
 <li><strong>Beállítások</strong>: Könyvelés indítása, Általános beállítások, Auto kontírozás, Kontír részletek, Könyvelési beállítás (táblázat).</li>
 </ul>
 
-<p>Nem látsz minden menüpontot? Ez rendben van. Csak azt látod, amihez van jogosultságod. Az E-ÁFA lépések csak magyar ügyfélnél jelennek meg.</p>
+<p>Nem látsz minden menüpontot? Ez rendben van. Csak azt látod, amihez van jogosultságod. A magyar automatikák és az E-ÁFA lépések csak bekapcsolt Magyar könyvelés mellett jelennek meg.</p>
 
 <h2 id="a-havi-folyamat">A havi folyamat 8 lépése</h2>
 
-<p>Minden hónapban ugyanezt a nyolc lépést végzed el, ebben a sorrendben. A sorrend azért fontos, mert minden lépés az előzőre épít: kontírozni csak a beérkezett számlát lehet, ÁFA-bevallást csak a kódolt tételekből lehet készíteni, lezárni pedig csak a kész hónapot érdemes.</p>
+<p>Minden hónapban ugyanezt a nyolc lépést végzed el, ebben a sorrendben. A sorrend azért fontos, mert minden lépés az előzőre épít: kontírozni csak a beérkezett számlát lehet, ÁFA-bevallást csak a kódolt tételekből lehet készíteni, véglegesen lezárni pedig csak a kész és a könyvelő által jóváhagyott hónapot érdemes.</p>
 
 <table class="erp-table">
 <thead><tr class="header"><th><strong>Lépés</strong></th><th><strong>Mit csinálsz</strong></th><th><strong>Hol olvasol róla</strong></th></tr></thead>
 <tbody>
-<tr class="odd"><td>1. Beérkezett számlák átvétele</td><td>A NAV-ból és a számlafogadóból minden szállítói számla bekerül.</td><td><a href="/hu/8-4-szamlak-beerkezese">8.4 Számlák beérkezése</a></td></tr>
-<tr class="even"><td>2. Kontírozás ellenőrzése</td><td>Javítod azokat a tételeket, amelyek nem a helyes főkönyvi számra kerültek.</td><td><a href="/hu/8-5-kontirozas">8.5 Kontírozás</a></td></tr>
-<tr class="odd"><td>3. E-ÁFA kódok</td><td>Minden számlatételnek van ÁFA-kategóriája.</td><td><a href="/hu/8-6-e-afa">8.6 E-ÁFA</a></td></tr>
-<tr class="even"><td>4. Bankkivonat feldolgozása</td><td>A banki tételek párosítva vannak a számlákkal.</td><td><a href="/hu/8-1-attekintes-havi-zaras#bankkivonat">8.1 Áttekintés, havi zárás</a></td></tr>
-<tr class="odd"><td>5. Értékcsökkenés elszámolása</td><td>A tárgyi eszközök havi écs-je a hónap végéig elszámolva.</td><td><a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a></td></tr>
-<tr class="even"><td>6. ÁFA-bevallás</td><td>Összeveted az E-ÁFA riportot a NAV adataival, és késznek jelölöd.</td><td><a href="/hu/8-6-e-afa">8.6 E-ÁFA</a></td></tr>
-<tr class="odd"><td>7. Hónap zárása</td><td>Lezárod a hónapot, hogy utólag ne változhasson.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a></td></tr>
-<tr class="even"><td>8. Átadás a könyvelőnek</td><td>Összeállítod a csomagot a hónap kontírozott tételeivel.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a></td></tr>
+<tr class="odd"><td>1. Bizonylatok teljeskörűsége</td><td>Minden bejövő és kimenő számla bekerült a rendszerbe, a NAV Online Számla adataival egyeztetve.</td><td><a href="/hu/8-4-szamlak-beerkezese">8.4 Számlák beérkezése</a></td></tr>
+<tr class="even"><td>2. Bank és pénztár</td><td>A bankkivonatok és a pénztár tételei a számlákhoz párosítva, a kiegyenlítések rögzítve.</td><td><a href="/hu/8-1-attekintes-havi-zaras#bank-es-penztar">8.1 Áttekintés, havi zárás</a></td></tr>
+<tr class="odd"><td>3. Kontírozás ellenőrzése</td><td>Javítod azokat a tételeket, amelyek nem a helyes főkönyvi számra kerültek. A technikai költségszámla (5299) egyenlege nulla.</td><td><a href="/hu/8-5-kontirozas">8.5 Kontírozás</a></td></tr>
+<tr class="even"><td>4. Bérek és vegyes tételek</td><td>A béreket, járulékokat és az egyéb kézi tételeket te jelölöd késznek.</td><td><a href="/hu/8-1-attekintes-havi-zaras#kezzel-jelolheto">8.1 Áttekintés, havi zárás</a></td></tr>
+<tr class="odd"><td>5. Tárgyi eszközök és értékcsökkenés</td><td>A tárgyi eszközök havi écs-je a hónap végéig elszámolva.</td><td><a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a></td></tr>
+<tr class="even"><td>6. E-ÁFA kódok és ÁFA-bevallás</td><td>Minden számlatételnek van E-ÁFA kódja, az E-ÁFA riport egyezik a NAV adataival, és késznek jelölöd. Amíg kód nélküli tétel van, nem jelölhető késznek.</td><td><a href="/hu/8-6-e-afa">8.6 E-ÁFA</a></td></tr>
+<tr class="odd"><td>7. Előzetes zárolás és átadás a könyvelőnek</td><td>Zárolod a hónap bizonylatait, és átadod a csomagot a könyvelőnek.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a></td></tr>
+<tr class="even"><td>8. Végleges zárás</td><td>A könyvelő jóváhagyása után lezárod a hónapot, hogy utólag ne változhasson.</td><td><a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a></td></tr>
 </tbody>
 </table>
 
@@ -43,25 +54,25 @@
 
 <h2 id="elso-lepesek">Első lépések: Könyvelés indítása</h2>
 
-<p>Ha most kezded használni a modult, ne a menüpontokat nyisd sorban. Használd a <strong>Könyvelés indítása</strong> varázslót. Nyolc rövid lépésben beállítja azt, ami nélkül a havi munka nem indul el:</p>
+<p>Ha most kezded használni a modult, ne a menüpontokat nyisd sorban. Használd a <strong>Könyvelés indítása</strong> varázslót. Nyolc rövid lépésben beállítja azt, ami nélkül a havi munka nem indul el. Az első lépés bekapcsolja a Magyar könyvelést:</p>
 
 <ol>
 <li><strong>Cég alapadatai</strong>: ÁFA-bevallás gyakorisága, üzleti év kezdete, eredménykimutatás eljárása.</li>
-<li><strong>Számlatükör</strong>: a magyar mintaszámlatükör betöltése.</li>
+<li><strong>Számlatükör</strong>: a magyar számlatükör betöltése.</li>
 <li><strong>Alapszámlák</strong>: vevő, szállító, bank, pénztár, ÁFA.</li>
 <li><strong>Költséghelyek</strong>, 5. <strong>Tárgyi eszköz csoportok</strong>, 6. <strong>Nyitó egyenlegek</strong>: ezeket kihagyhatod, ha nincs rájuk szükséged.</li>
 <li><strong>Gazdasági év</strong>: az év időszakainak létrehozása.</li>
 <li><strong>Automatizálás</strong>: mit végezzen el a rendszer magától.</li>
 </ol>
 
-<p>A varázsló megjegyzi, hol tartasz. Bármikor abbahagyhatod, és később folytathatod. A részleteket a <a href="/hu/8-2-konyveles-inditasa">8.2 Könyvelés indítása</a> fejezet írja le.</p>
+<p>A varázsló megjegyzi, hol tartasz. Bármikor abbahagyhatod, és később folytathatod. A részleteket a <a href="/hu/8-2-konyveles-inditasa">8.2 Könyvelés indítása</a> fejezet írja le. Ha gyorsabban haladnál: a <strong>Magyar alapcsomag</strong> egy kattintással felveszi a minden magyar cégnél közös törzsadatokat, a többit pedig Excelből töltheted be. Ezt a <a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a> fejezet írja le.</p>
 
 <div class="call tip"><strong>Tipp</strong>
 <p>A főoldal Könyvelés fülén addig látsz egy <strong>Könyvelés indítása: x/y lépés kész</strong> sávot, amíg az alapbeállítások nincsenek készen. A <strong>Folytatás</strong> gombbal oda jutsz, ahol abbahagytad.</p>
 </div>
 
 <div class="call warn"><strong>Figyelem</strong>
-<p>A lezárt hónapba nem lehet számlát rögzíteni vagy módosítani. A hónapot csak akkor zárd le, ha az első hat lépés kész. A rendszer figyelmeztet, ha még van nyitott lépés, de a lezárást nem tiltja meg.</p>
+<p>A lezárt hónapba nem lehet számlát rögzíteni vagy módosítani. A hónapot csak akkor zárd le véglegesen, ha az előző hét lépés kész, és a könyvelő jóváhagyta. A rendszer figyelmeztet, ha még van nyitott lépés, de a lezárást nem tiltja meg.</p>
 </div>
 
 <h2 id="fejezetek">A fejezet további részei</h2>
@@ -77,4 +88,5 @@
 <li><a href="/hu/8-8-kimutatasok">8.8 Kimutatások</a></li>
 <li><a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a></li>
 <li><a href="/hu/8-10-beallitasok">8.10 Beállítások</a></li>
+<li><a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a></li>
 </ul>

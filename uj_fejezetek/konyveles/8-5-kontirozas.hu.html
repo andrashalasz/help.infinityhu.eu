@@ -8,8 +8,10 @@
 <li>az <strong>Auto kontírozás</strong> szabály, amelyik illeszkedik a tételre;</li>
 <li>a tételen megadott <strong>költségkategória</strong> főkönyvi száma;</li>
 <li>a <strong>Könyvelési beállítás (táblázat)</strong> cellája: a partner és a termék csoportja alapján;</li>
-<li>az <strong>alapértelmezett szám</strong> (Beállítások → Alapértelmezett főkönyvi számok).</li>
+<li>az <strong>alapértelmezett szám</strong> (Beállítások → Alapértelmezett főkönyvi számok). A költség alapértelmezett száma lehetőleg az <strong>5299 Besorolandó költségek (technikai)</strong> legyen: a Magyar alapcsomag ezt állítja be, ha még nincs alapértelmezett költségszámla.</li>
 </ol>
+
+<p>Az ÁFA sor főkönyvi számát a rendszer az E-ÁFA kód ÁFA főkönyvi számából veszi. Ha a kódhoz nincs ÁFA főkönyvi szám, a rendszer <strong>nem talál ki csendben tartalék számot</strong>: a tétel <strong>ellenőrzendő</strong> marad a Kontír ellenőrzésben, és ott kell beállítani a hiányzó számot.</p>
 
 <p>A tétel akkor lesz <strong>Kontírozott</strong>, ha a tartozik és a követel oldal egyenlege nulla, és minden sorban van főkönyvi szám. Ha bármelyik hiányzik, a tranzakció <strong>Normál</strong> státuszban marad, és javítani kell.</p>
 
@@ -17,15 +19,15 @@
 
 <p><strong>Könyvelés → Havi munka → Kontír ellenőrzés</strong>.</p>
 
-<p>Az oldalon csak a javítandó tételek vannak, bizonylatonként. Szűrhetsz: <strong>Mind</strong>, <strong>Normál</strong>, <strong>Alapértelmezett költségszámla</strong>. A <strong>Bizonylatszám</strong> mezővel keresni is tudsz. Ha nincs teendő, ezt látod: <em>Nincs teendő: minden könyvelendő tétel kontírozott.</em></p>
+<p>Ez a havi zárás 3. lépése. Az oldalon csak a javítandó tételek vannak, bizonylatonként. Szűrhetsz: <strong>Mind</strong>, <strong>Normál</strong>, <strong>Alapértelmezett költségszámla</strong>. A <strong>Bizonylatszám</strong> mezővel keresni is tudsz. A havi zárás kártyán ennek a lépésnek a sorában a technikai költségszámla egyenlege is látszik (például <em>5299 Besorolandó költségek (technikai): 0 Ft</em>). A lépés csak akkor kész, ha ez nulla. Ha nincs teendő, ezt látod: <em>Nincs teendő: minden könyvelendő tétel kontírozott.</em></p>
 
 <!-- KÉP: A Kontír ellenőrzés munkalista | /booking/posting-review/index | a bizonylatok listája a Kontír okok oszloppal, a „Beállítom” gomb és a „Szabály ebből” gomb -->
 
 <h3 id="javitas">Így javítod a hibás tételt</h3>
 
 <ol>
-<li>Nézd meg a <strong>Kontír okok</strong> oszlopot. Például: <em>2. sor: nincs költségkategória, az alapértelmezett költségszámlára került (5211)</em>, vagy <em>a(z) „Szoftver” költségkategóriához nincs főkönyvi szám</em>.</li>
-<li>Kattints az okra, vagy a <strong>Beállítom</strong> gombra. A rendszer oda visz, ahol a hibát javítani kell (költségkategória, folyószámla, tárgyi eszköz, E-ÁFA pozíció).</li>
+<li>Nézd meg a <strong>Kontír okok</strong> oszlopot. Például: <em>Áfa sor: a számlatétel E-ÁFA pozíciójához nincs főkönyvi szám.</em>, <em>Bank sor: a(z) „HUF Bank (Main)” folyószámlához nincs főkönyvi szám.</em> vagy <em>Nincs főkönyvi dátum.</em></li>
+<li>Kattints az okra, vagy a <strong>Beállítom</strong> gombra. A rendszer oda visz, ahol a hibát javítani kell (költségkategória, folyószámla, tárgyi eszköz). Az ÁFA sornál a <strong>Beállítom</strong> a számlatükör E-ÁFA hozzárendelés nézetét nyitja meg, ahol az E-ÁFA kód mellé felveheted az ÁFA főkönyvi számot (<a href="/hu/8-6-e-afa">8.6 E-ÁFA</a>).</li>
 <li>Javítsd a hibát a forrásánál. Ne a tételt módosítsd.</li>
 <li>A törzsadat javítása után az érintett tételek <strong>automatikusan újrakontírozódnak</strong>. A listából eltűnnek.</li>
 </ol>
@@ -46,8 +48,12 @@
 
 <p>Válaszd ki a <strong>Sor</strong> típusát (<strong>Értékesítés (Bevétel sor)</strong> vagy <strong>Beszerzés (Költség sor)</strong>), a <strong>Főkönyvi szám</strong>t, szükség esetén az <strong>Ellenszámla</strong>t, majd kattints a <strong>Mentés és újrakontírozás</strong> gombra. A bizonylat azonnal újrakontírozódik.</p>
 
+<div class="call tip"><strong>Tipp</strong>
+<p>Az <strong>Alapértelmezett költségszámla</strong> szűrő azokat a tételeket mutatja, amelyek a tartalék (lehetőleg 5299) számlára kerültek. Ezeket a hónap végéig sorold be, mert a technikai számla egyenlege a zárásig nulla kell legyen.</p>
+</div>
+
 <div class="call warn"><strong>Figyelem</strong>
-<p>A tárgyi eszköz beszerzése nem költség. Ha a tétel terméke <em>Tárgyi eszköz</em> csoportú, a Kontír ellenőrzés a <strong>Tárgyi eszköz rögzítése</strong> gombot ajánlja. Ne szabállyal oldd meg: rögzítsd tárgyi eszközként (<a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a>).</p>
+<p>A tárgyi eszköz beszerzése nem költség. Ha a tétel terméke <em>Tárgyi eszköz</em> csoportú, a Kontír ellenőrzés a <strong>Tárgyi eszköz rögzítése</strong> gombot ajánlja. Ne szabállyal oldd meg: rögzítsd tárgyi eszközként, a beszerzés ekkor a 161 Beruházások számlán keresztül megy (<a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a>).</p>
 </div>
 
 <h2 id="javasolt-kategoriak">Javasolt költségkategóriák</h2>

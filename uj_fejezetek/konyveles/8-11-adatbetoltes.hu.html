@@ -1,0 +1,85 @@
+<p>Az <strong>Adatbetöltés</strong> oldalon a könyvelés indításához szükséges törzsadatokat töltheted be Excelből. Letöltöd a mintát, kitöltöd (vagy beleilleszted a könyvelőtől kapott adatokat), és feltöltöd. Betöltés előtt mindig előnézetet kapsz. A <strong>Magyar alapcsomag</strong> egy kattintással felveszi azt, ami minden magyar cégnél közös.</p>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Az Adatbetöltés csak bekapcsolt <strong>Magyar könyvelés</strong> mellett jelenik meg (<a href="/hu/8-10-beallitasok">8.10 Beállítások</a>). A <strong>Könyvelés indítása</strong> varázslóból is eléred: a tetején az <strong>Adatbetöltés</strong> gomb ide visz.</p>
+</div>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Könyvelés → Törzsadatok → Adatbetöltés</strong>. Az oldal tetején a <strong>Magyar alapcsomag</strong> kártya áll, alatta a <strong>Betölthető adatok</strong> kártyái. Minden kártyán látod, hány tétel van már a rendszerben (például <em>381 főkönyvi szám</em>), egy rövid leírást, a fájlválasztót és a <strong>Minta letöltése (XLSX)</strong> hivatkozást.</p>
+
+<!-- KÉP: Az Adatbetöltés oldal teteje | /booking/setup/data-import | a Magyar alapcsomag kártya a gombokkal és a Betölthető adatok első kártyái (Számlatükör, Költséghelyek, Eszközcsoportok) -->
+
+<h2 id="alapcsomag">Magyar alapcsomag</h2>
+
+<p>A <strong>Magyar alapcsomag betöltése</strong> gomb egyszerre felveszi a hiányzó adatokat, a meglévőket nem módosítja. Bármikor újra futtatható. A csomag tartalma:</p>
+
+<ul>
+<li>a magyar számlatükör sablon, a gyakran használt számok bekapcsolva, az 5299 technikai költségszámla alapértelmezett költségszámlaként (ha még nem volt beállítva);</li>
+<li>az értékcsökkenési típusok (2–50% lineáris, azonnali) és a tárgyi eszköz alapcsoportok a társasági adótörvény kulcsaival;</li>
+<li>az E-ÁFA alapszabályok a gyakori magyar esetekre;</li>
+<li>a könyvelési csoportok és a Könyvelési beállítás (táblázat) üres cellái (értékesítés 91x/92x, beszerzés 261/511/815);</li>
+<li>az E-ÁFA kód → ÁFA főkönyvi szám hozzárendelés (4661 / 4671, fordított adózásnál 4664–4666 / 4673–4675) a kód nélküli ÁFA-számlákon;</li>
+<li>alap költségkategóriák 5xx főkönyvi számokkal (bérleti díj, közüzem, irodaszer, üzemanyag, telefon, könyvelés, bankköltség, biztosítás és így tovább).</li>
+</ul>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Az ÁFA hozzárendelést és a költségkategóriákat a könyvelő nézze át. Ezek javaslatok, a cég saját számozásához igazítani kell őket.</p>
+</div>
+
+<h3 id="elonezet">Mi kerülne be? (előnézet)</h3>
+
+<p>Betöltés előtt kattints a <strong>Mi kerülne be? (előnézet)</strong> gombra. A rendszer kiírja: <em>Előnézet: ennyi jönne létre, ha most betöltenéd. Még semmi nem változott.</em> Az összesítő mutatja, mennyi <strong>Létrehozva</strong>, <strong>Bekapcsolva</strong>, <strong>Megvolt / kimaradt</strong> tétel lenne, és mennyi a <strong>Figyelem</strong>. Alatta a <strong>Terület / Tétel / Státusz / Részletek</strong> táblázat tételenként megmondja, mi történne.</p>
+
+<!-- KÉP: A „Mi kerülne be?” előnézet | /booking/setup/data-import?package=preview | az összesítő (Létrehozva, Bekapcsolva, Megvolt / kimaradt, Figyelem) és a Terület / Tétel / Státusz / Részletek táblázat -->
+
+<h2 id="excel">Betöltés Excelből</h2>
+
+<ol>
+<li>A kívánt adatfajta kártyáján kattints a <strong>Minta letöltése (XLSX)</strong> hivatkozásra.</li>
+<li>Nyisd meg a fájlt. Az <strong>Adatok</strong> lapot töltsd ki, soronként egy tétel. Az első sor a fejléc: ne módosítsd. A <strong>*</strong>-gal jelölt oszlop kötelező. Az oszlopok sorrendje szabadon változhat, a felesleges oszlop törölhető.</li>
+<li>Az <strong>Útmutató</strong> lap oszloponként leírja, mi kötelező, és milyen értékek engedettek.</li>
+<li>A kártyán kattints a <strong>Tallózás</strong> gombra, válaszd ki a fájlt (xlsx, xls vagy csv), majd kattints a <strong>Feltöltés és ellenőrzés</strong> gombra.</li>
+<li>Olvasd át az előnézetet. A tételek <strong>új</strong>, <strong>módosul</strong>, <strong>változatlan</strong>, <strong>kimarad</strong> vagy <strong>hibás</strong> besorolást kapnak, a hibákat soronként megmutatja a rendszer.</li>
+<li>Ha nincs hibás sor, kattints a <strong>Betöltés</strong> gombra. Csak ez a gomb ír az adatbázisba.</li>
+</ol>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>Ismételt feltöltés ugyanazzal a kulccsal módosítja a meglévő tételt, nem hoz létre másodikat. Az üres, nem kötelező cella azt jelenti, hogy a meglévő érték marad. A betöltés <strong>soha nem töröl</strong>.</p>
+</div>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha a betöltés érinti a már kontírozott tételeket (például a Könyvelési beállítás táblázat), az előnézet figyelmeztet, hogy hány tranzakció kontírozódik újra. Csak hibátlan fájl tölthető be: ha bármelyik sor hibás, előbb javítsd a fájlt.</p>
+</div>
+
+<h2 id="adatfajtak">Mit tölthetsz be?</h2>
+
+<table class="erp-table">
+<thead><tr class="header"><th><strong>Adatfajta</strong></th><th><strong>Mire való</strong></th><th><strong>Főbb oszlopok</strong></th></tr></thead>
+<tbody>
+<tr class="odd"><td>Számlatükör</td><td>A főkönyvi számok listája. A minta a teljes magyar számlatükör (<a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a>).</td><td>Főkönyvi szám, Megnevezés, Szülő főkönyvi szám, Könyvelhető, Csoport, Alapértelmezett E-ÁFA kód, ÁFA oldal, Aktív</td></tr>
+<tr class="even"><td>Költséghelyek</td><td>Részlegek, telephelyek, projektek.</td><td>Kód, Megnevezés, Költség funkció, Telephelyek</td></tr>
+<tr class="odd"><td>Eszközcsoportok</td><td>Tárgyi eszköz csoportok kulccsal és főkönyvi számokkal (<a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a>).</td><td>Kód, Megnevezés, Fajta, Számviteli écs, Adótörvényi écs, Bruttó érték számla, Écs számla, Écs költség számla, Beruházás számla (161)</td></tr>
+<tr class="even"><td>Tárgyi eszközök nyitó állománya</td><td>Az eddig máshol nyilvántartott eszközök a fordulónapi állapottal. Főkönyvi tétel nem készül (azt a nyitó egyenleg adja), az écs a fordulónaptól folytatódik.</td><td>Leltári szám, Megnevezés, Eszközcsoport kód, Beszerzés dátuma, Bruttó érték, Eddig elszámolt számviteli és adótörvényi écs. A <strong>Fordulónap</strong> mezőt a kártyán adod meg.</td></tr>
+<tr class="odd"><td>Nyitó főkönyvi egyenlegek</td><td>Az előző év záró főkönyvi kivonata (1–4. számlaosztály). A tartozik és a követel összesen egyezzen. Újrafeltöltéskor a fájlban szereplő számok egyenlege felülíródik, a többié megmarad.</td><td>Főkönyvi szám, Nyitó tartozik, Nyitó követel. Az <strong>Üzleti év</strong> mezőt a kártyán adod meg.</td></tr>
+<tr class="even"><td>Költségkategóriák</td><td>A szállítói számlák költségkategóriái és az 5xx főkönyvi szám, amire a költség kerül.</td><td>Kód, Megnevezés, Csoport, Főkönyvi szám</td></tr>
+<tr class="odd"><td>Könyvelési csoportok</td><td>Partner- és termékcsoportok a Könyvelési beállítás táblázathoz.</td><td>Fajta, Kód, Csoport neve, Sorrend, Aktív</td></tr>
+<tr class="even"><td>Könyvelési beállítás táblázat</td><td>Partnercsoport × termékcsoport → értékesítési és beszerzési főkönyvi szám (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>). A betöltés után az érintett tranzakciók újrakontírozódnak.</td><td>Partnercsoport, Termékcsoport, Értékesítés főkönyvi száma, Beszerzés főkönyvi száma, Költséghely kód</td></tr>
+<tr class="odd"><td>Partnerek könyvelési csoportja</td><td>Partnerek csoportba sorolása adószám szerint. Üresen a partner az országa szerinti csoportba esik.</td><td>Adószám, Partner neve, Könyvelési csoport</td></tr>
+<tr class="even"><td>Termékek könyvelési csoportja</td><td>Termékek csoportba sorolása cikkszám szerint. Üresen a termék típusa dönt.</td><td>Cikkszám, Termék neve, Könyvelési csoport</td></tr>
+<tr class="odd"><td>E-ÁFA szabályok</td><td>Az automatikus E-ÁFA kódolás szabályai (<a href="/hu/8-6-e-afa">8.6 E-ÁFA</a>).</td><td>Irány, Viszonylat, ÁFA-kulcs (%), ÁFA-jogcím, Tétel fajtája, Prioritás, E-ÁFA kód, Megjegyzés, Aktív</td></tr>
+</tbody>
+</table>
+
+<h2 id="sorrend">Milyen sorrendben töltsd be?</h2>
+
+<ol>
+<li>Előbb a <strong>Magyar alapcsomag</strong>, vagy a <strong>Számlatükör</strong>. A többi adat főkönyvi számokra hivatkozik, ezeknek már létezniük kell. A Költségkategóriák mintájában a javasolt főkönyvi szám csak akkor szerepel, ha a számlatükörben már megvan.</li>
+<li><strong>Költséghelyek</strong> és <strong>Eszközcsoportok</strong>.</li>
+<li><strong>Nyitó főkönyvi egyenlegek</strong>, majd a <strong>Tárgyi eszközök nyitó állománya</strong>. A két összesen egyezzen: az eszközök bruttó értéke és halmozott écs-je az egyenlegekben szerepel (1x és 1x9 számlák).</li>
+<li><strong>Költségkategóriák</strong>, <strong>Könyvelési csoportok</strong>, <strong>Könyvelési beállítás táblázat</strong>, <strong>Partnerek</strong> és <strong>Termékek könyvelési csoportja</strong>, <strong>E-ÁFA szabályok</strong>.</li>
+</ol>
+
+<div class="call tip"><strong>Tipp</strong>
+<p>A Könyvelési beállítás táblázat mintája a jelenlegi értékeket tartalmazza, ezért változatlanul visszatöltve semmi nem változik. A <em>Javasolt</em> oszlopok a Magyar alapcsomag javaslatai, csak tájékoztatók. Az Eszközök nyitó állománya mintában az <strong>Adatok</strong> lap üres, a példasorok nem töltődnek be.</p>
+</div>

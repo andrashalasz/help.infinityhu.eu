@@ -4,11 +4,22 @@
 
 <p><strong>Könyvelés → Beállítások → Általános beállítások</strong>. Az oldal tetején a <strong>Beállítási ellenőrzőlista</strong> mutatja, mi hiányzik a kontírozáshoz: <em>Számlatükör</em>, <em>Bank/pénztár</em>, <em>Költségkategóriák</em>, <em>Alapértelmezett számlák</em>, <em>Kontír részletek</em>. A narancs elemre kattintva oda jutsz, ahol pótolni kell.</p>
 
-<!-- KÉP: Az Általános beállítások oldal a Beállítási ellenőrzőlistával | /booking/booking-setting/index | az ellenőrzőlista narancs és zöld elemei, alatta a szekciók (Alapértelmezett főkönyvi számok, NAV bejövő számlák) -->
+<!-- KÉP: Az Általános beállítások oldal a Beállítási ellenőrzőlistával | /booking/booking-setting/index | az ellenőrzőlista narancs és zöld elemei, alatta a Magyar könyvelés bekapcsolva választó -->
+
+<h2 id="magyar-konyveles">Magyar könyvelés bekapcsolva</h2>
+
+<p>Az oldal tetején, a Beállítási ellenőrzőlista alatt áll a <strong>Magyar könyvelés bekapcsolva</strong> választó (<strong>Igen</strong> / <strong>Nem</strong>). Alatta a <strong>Könyvelés indítása varázsló</strong> hivatkozás a varázslóra visz.</p>
+
+<ul>
+<li>Alapértelmezetten minden cégnél <strong>Nem</strong>.</li>
+<li><strong>Igen</strong> esetén működik a havi zárás ellenőrzőlista, az automatikus kontírozás, az E-ÁFA automatika, a NAV bejövő számlák és az újabb oldalak (például az <strong>Adatbetöltés</strong>).</li>
+<li><strong>Nem</strong> esetén, vagy ha a számlakiállító (a saját céged) nem magyar, a modul úgy működik, mint korábban.</li>
+<li>A <strong>Könyvelés indítása</strong> varázsló első lépése bekapcsolja (<a href="/hu/8-2-konyveles-inditasa">8.2 Könyvelés indítása</a>).</li>
+</ul>
 
 <h2 id="alap-fokonyvi">Alapértelmezett főkönyvi számok</h2>
 
-<p>A kontírozás ezeket használja, ha a sorhoz nincs szabály, költségkategória vagy folyószámla szerinti főkönyvi szám. Négy számot adsz meg: <strong>Vevő</strong>, <strong>Szállító</strong>, <strong>Árbevétel</strong>, <strong>Költség</strong>. Csak könyvelhető számla választható.</p>
+<p>A kontírozás ezeket használja, ha a sorhoz nincs szabály, költségkategória vagy folyószámla szerinti főkönyvi szám. Négy számot adsz meg: <strong>Vevő</strong>, <strong>Szállító</strong>, <strong>Árbevétel</strong>, <strong>Költség</strong>. Csak könyvelhető számla választható. A <strong>Költség</strong> alapértelmezett száma lehetőleg az <strong>5299 Besorolandó költségek (technikai)</strong> legyen. Az ide kerülő tételeket a Kontír ellenőrzésben sorolod be, és az egyenlegének a hónap végére nullának kell lennie (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>). A Magyar alapcsomag ezt állítja be, ha még nincs alapértelmezett költségszámla.</p>
 
 <h2 id="afa-es-uzleti-ev">ÁFA és üzleti év</h2>
 
@@ -47,11 +58,23 @@
 
 <p>Itt kapcsolod be az <strong>Új év automatikus nyitása</strong>, a <strong>Bizonylatok automatikus zárása</strong> és a <strong>Könyvelés automatikus zárása</strong> beállítást. Az utóbbinál a <strong>Könyvelés zárása a hónap vége után (nap)</strong> mező adja meg, hányadik napon zárjon. Az automatika naponta fut. A részleteket lásd a <a href="/hu/8-9-idoszakzaras-es-atadas">8.9 Időszakzárás és átadás</a> fejezetben.</p>
 
-<h2 id="kimutatasok-es-eszkozok">Kimutatások és tárgyi eszközök</h2>
+<h2 id="kimutatasok">Kimutatások</h2>
 
 <ul>
 <li><strong>Eredménykimutatás eljárása</strong>: <em>Összköltség-eljárás („A” változat)</em> vagy <em>Forgalmi költség eljárás („B” változat)</em>. Az utóbbihoz a költséghelyeknél meg kell adni a funkciót.</li>
+</ul>
+
+<h2 id="targyi-eszkozok">Tárgyi eszközök</h2>
+
+<p>Az oldal <strong>Tárgyi eszközök</strong> részén ezeket állíthatod (a működésüket a <a href="/hu/8-7-targyi-eszkozok">8.7 Tárgyi eszközök</a> fejezet írja le):</p>
+
+<ul>
 <li><strong>Leltári szám előtagja</strong>: ha a leltári számot üresen hagyod, a rendszer adja: előtag-év-sorszám, például <em>TE-2026-0001</em>.</li>
+<li><strong>Beszerzés a 161 Beruházások számlán keresztül</strong> (<strong>Igen</strong> / <strong>Nem</strong>): igen esetén a beszerzési számlán az eszköz a 161-re kerül, üzembe helyezéskor megy át a 14x számlára.</li>
+<li><strong>Beruházások főkönyvi száma (161)</strong>: alapból <em>Automatikus: az első könyvelhető 161-es szám</em>.</li>
+<li><strong>Kisértékű eszköz határa (Ft, ez alatt)</strong>: az ennél olcsóbb eszközt egy összegben írja le a rendszer. Alapértelmezetten 200 000 Ft.</li>
+<li><strong>Kisértékű eszköz egy összegű leírása</strong> (<strong>Igen</strong> / <strong>Nem</strong>): a kisértékű eszköz T 572 / K écs könyveléssel egyből leíródik, és 0 értékkel marad a nyilvántartásban.</li>
+<li><strong>Értékcsökkenés napi arányosítása</strong>: <em>Az év tényleges napjai (365 / 366)</em> vagy fix 365 nap. Az écs az üzembe helyezés napjától számolódik.</li>
 </ul>
 
 <!-- KÉP: Az Időszakzárás és a Banki párosítás szekció | /booking/booking-setting/index | a három időszakzárási kapcsoló, a „Könyvelés zárása a hónap vége után (nap)” mező és az Automatikus banki párosítás kapcsoló a súgószövegekkel -->

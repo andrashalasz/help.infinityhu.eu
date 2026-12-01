@@ -1,6 +1,6 @@
 <p>Az ÁFA-bevallás a NAV e-ÁFA rendszerében kódokból épül fel: minden számlatételnek kell egy <strong>E-ÁFA kód</strong>, vagyis egy ÁFA-kategória (például 27%-os belföldi beszerzés, fordított adózás, tárgyi mentes beszerzés). Kód nélküli tétel nem kerül be a riportba, ezért a bevallás hiányos lenne.</p>
 
-<p>Ez a fejezet a magyar ÁFA-szabályokra vonatkozik. Az E-ÁFA menüpontok csak magyar ügyfélnél látszanak.</p>
+<p>Ez a fejezet a magyar ÁFA-szabályokra vonatkozik. Az E-ÁFA automatika és menüpontok csak bekapcsolt Magyar könyvelésnél működnek (<a href="/hu/8-10-beallitasok">8.10 Beállítások</a>).</p>
 
 <h2 id="hogyan-kapnak-kodot">Honnan kap kódot a tétel</h2>
 
@@ -13,6 +13,16 @@
 </ol>
 
 <p>A kézzel választott kódot a szabályok soha nem írják felül.</p>
+
+<h2 id="afa-szam">Az E-ÁFA kód ÁFA főkönyvi száma</h2>
+
+<p>A kódhoz tartozik egy ÁFA főkönyvi szám is: ide kerül a tétel ÁFA-ja a kontírozáskor (például 4661 levonható, 4671 fizetendő, fordított adózásnál 4664–4666 és 4673–4675). A hozzárendelést a számlatükör <strong>E-ÁFA hozzárendelés</strong> nézetén állítod be (<a href="/hu/8-3-szamlatukor">8.3 Számlatükör</a>). A <strong>Magyar alapcsomag</strong> a gyakori kódokhoz alapból felveszi (<a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a>), de ezt a könyvelő nézze át.</p>
+
+<div class="call warn"><strong>Figyelem</strong>
+<p>Ha egy E-ÁFA kódhoz nincs ÁFA főkönyvi szám, a rendszer nem választ csendben tartalék ÁFA számlát. A tétel <strong>ellenőrzendő</strong> marad a <strong>Kontír ellenőrzés</strong> oldalon (<em>Áfa sor: a számlatétel E-ÁFA pozíciójához nincs főkönyvi szám.</em>). A <strong>Beállítom</strong> gomb a számlatükör E-ÁFA hozzárendelés nézetét nyitja meg, ahol pótolhatod a hiányzó számot. Utána a tétel magától újrakontírozódik.</p>
+</div>
+
+<!-- KÉP: A számlatükör E-ÁFA hozzárendelés nézete | /booking/main-book-core/index?type=1&evat=1 | a Főkönyv azonosító, Főkönyv név, Alapértelmezett E-ÁFA kód, További engedélyezett kódok és ÁFA oldal oszlop -->
 
 <h2 id="szabalyok">E-ÁFA szabályok</h2>
 
@@ -32,7 +42,7 @@
 </tbody>
 </table>
 
-<p>Az első használatnál kattints az <strong>Alapszabályok betöltése</strong> gombra. Ez felveszi a gyakori magyar eseteket: belföldi 27/18/5%, EU-s és harmadik országbeli ügyletek, fordított adózás. A meglévő szabályokhoz nem nyúl. Saját szabályt a <strong>Létrehozás</strong> gombbal veszel fel.</p>
+<p>Az első használatnál kattints az <strong>Alapszabályok betöltése</strong> gombra. Ez felveszi a gyakori magyar eseteket: belföldi 27/18/5%, EU-s és harmadik országbeli ügyletek, fordított adózás. A meglévő szabályokhoz nem nyúl. Ugyanezt az alapcsomag is elvégzi, a szabályokat pedig Excelből is betöltheted (<a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a>). Saját szabályt a <strong>Létrehozás</strong> gombbal veszel fel.</p>
 
 <!-- KÉP: Az E-ÁFA szabályok listája | /finance/evat-rule/index | a szabálysorok a viszonylat, ÁFA-kulcs, jogcím, fajta, prioritás és kód oszlopokkal, az Alapszabályok betöltése gomb -->
 
@@ -49,7 +59,7 @@
 <ol>
 <li>Állítsd be az időszakot: <strong>Időszak kezdete</strong> és <strong>Időszak vége</strong>. A <strong>Dátum alapja</strong> lehet <em>Teljesítés dátuma</em> vagy <em>Kiállítás dátuma</em>.</li>
 <li>Szűkíts a <strong>Nincs kód</strong> szűrővel, hogy csak a hiányosak maradjanak. Az <strong>Irány</strong> és a <strong>Számlaszám vagy tétel</strong> mezővel tovább szűkíthetsz.</li>
-<li>Kattints az <strong>Automatikus kódolás</strong> gombra. A rendszer a szabályok szerint kódolja a szűrt időszak kód nélküli tételeit.</li>
+<li>Kattints az <strong>Automatikus kódolás</strong> gombra. A rendszer a szabályok szerint kódolja a szűrt időszak kód nélküli tételeit. Az előzőleg már kódolt tételeknek is kitölti az ÁFA főkönyvi számát (a <strong>Főkönyvi szám</strong> oszlopban látod), és újrakontírozza őket.</li>
 <li>Ami megmaradt, annak válassz kódot a sorban az <strong>E-ÁFA kód</strong> mezőben. Ha kell, nyisd meg a számlát (<strong>Számla megnyitása</strong>).</li>
 </ol>
 
@@ -70,7 +80,7 @@
 <li>A riport kódonként mutatja az <strong>Időszak adóalap</strong> és az <strong>Időszak áfa</strong> összegét, alul pedig a <strong>Fizetendő áfa</strong>, a <strong>Levonható áfa</strong> és az <strong>Egyenleg</strong>: <em>befizetendő (+) / visszaigényelhető (−)</em> értéket.</li>
 <li>Ha kód nélküli tétel van, a riport figyelmeztet, és a <strong>Kód nélküli tételek megnyitása</strong> gomb oda visz. Előbb ezt rendezd.</li>
 <li>Vesd össze az összegeket a NAV-nál látható adatokkal. Az <strong>Excel export</strong> gombbal le is töltheted.</li>
-<li>Ha egyezik, add le a bevallást (vagy add át a könyvelődnek), majd a havi zárás listán jelöld a lépést <strong>Késznek</strong>.</li>
+<li>Ha egyezik, add le a bevallást (vagy add át a könyvelődnek), majd a havi zárás listán jelöld késznek a 6. lépést (<strong>E-ÁFA kódok és ÁFA-bevallás</strong>). Amíg kód nélküli tétel van, a lépés nem jelölhető késznek.</li>
 </ol>
 
 <p>Az időszak a beállított bevallási gyakoriságból jön (havi, negyedéves, éves). A határidő havi és negyedéves esetén a következő hónap 20-a, éves esetén a következő év február 25-e.</p>

@@ -1,4 +1,4 @@
-<p>A hónap végén két dolgot kell tenned: lezárni a hónapot, hogy a számok utólag ne változzanak, és átadni a kontírozott tételeket a könyvelőnek. Ez a havi folyamat 7. és 8. lépése.</p>
+<p>A hónap végén két dolgot kell tenned: átadni a kontírozott tételeket a könyvelőnek, majd a jóváhagyása után lezárni a hónapot, hogy a számok utólag ne változzanak. Ez a havi folyamat 7. lépése (<strong>Előzetes zárolás és átadás a könyvelőnek</strong>) és 8. lépése (<strong>Végleges zárás</strong>).</p>
 
 <h2 id="idoszakok">Gazdasági időszakok</h2>
 
@@ -11,31 +11,42 @@
 
 <p>Azért van két külön időszak, hogy a könyvelőnek nyitva maradhasson a könyvelés akkor is, amikor új gazdasági esemény már nem keletkezik.</p>
 
+<p>Két külön menüpont kezeli őket:</p>
+
+<ul>
+<li><strong>Könyvelés → Törzsadatok → Gazdasági időszakok</strong>: az évek listája. Itt hozol létre új évet az <strong>Új gazdasági év</strong> ablakkal, és itt nyitod meg vagy zárod le az egész évet.</li>
+<li><strong>Könyvelés → Havi munka → Hónap zárása</strong>: a kiválasztott év 12 hónapja, hónaponként <strong>Zárás</strong> és <strong>Nyitás</strong> gombbal. Ha a kiválasztott évhez még nincs időszak, az oldal az <strong>Új gazdasági év</strong> létrehozását ajánlja fel.</li>
+</ul>
+
 <p>Egy hónap állapota lehet: <strong>Új – még nem rögzíthető</strong> (csak törzsadat hozható létre), <strong>Nyitott</strong> (rögzíthető és módosítható), <strong>Lezárt</strong>, <strong>Lezárt – automatikusan</strong>, illetve <strong>Kézzel nyitva</strong>.</p>
 
 <!-- KÉP: A Gazdasági időszakok lista az év sorával és a lenyitott hónapokkal | /booking/economic-period/index | a Bizonylatok és Könyvelés oszlop állapota, a hónapsorok Lezárás / Megnyitás gombbal és a Lezárás előtti ellenőrzés -->
 
 <h2 id="hogyan-zarj">Így zárod le a hónapot</h2>
 
-<p><strong>A legegyszerűbb mód:</strong> a <strong>Könyvelés → Áttekintés</strong> oldalon, a havi zárás listán kattints a <strong>Hónap zárása</strong> gombra. A gomb mindkét időszakot lezárja.</p>
+<p>A havi zárás listán (<strong>Könyvelés → Áttekintés</strong>) két külön lépés van:</p>
+
+<ol>
+<li><strong>7. Előzetes zárolás és átadás a könyvelőnek</strong>: az <strong>Előzetes zárolás</strong> gombbal zárolod a hónap bizonylatait, az <strong>Átadás a könyvelőnek</strong> gombbal pedig elkészíted a csomagot (lásd lent). Amíg ez nincs kész, a lépés mellett ez áll: <em>A bizonylatok még nincsenek zárolva · Még nem készült átadási csomag</em>.</li>
+<li><strong>8. Végleges zárás</strong>: a könyvelő jóváhagyása után kattints a <strong>Hónap zárása</strong> gombra. Utána erre a hónapra nem lehet számlát rögzíteni és könyvelni.</li>
+</ol>
 
 <p><strong>Hónap szerinti kezelés:</strong></p>
 
 <ol>
-<li>Nyisd meg a <strong>Könyvelés → Havi munka → Hónap zárása</strong> oldalt.</li>
-<li>Kattints az év sorának elején a nyílra (<strong>Hónapok megjelenítése</strong>).</li>
-<li>A hónap sorában olvasd el a <strong>Lezárás előtti ellenőrzés</strong> eredményét: <em>Kód nélküli E-ÁFA tétel</em> és <em>Normál (nem kontírozott) tranzakció</em>. Ha mindkettő <em>Rendben</em>, mehet.</li>
-<li>Kattints a <strong>Lezárás</strong> gombra a <strong>Bizonylatok nyitva</strong> vagy a <strong>Könyvelés nyitva</strong> oszlopban.</li>
+<li>Nyisd meg a <strong>Könyvelés → Havi munka → Hónap zárása</strong> oldalt, és válaszd ki az évet. Az oldal tetején a <em>Havi zárás 8/8. lépés</em> jelzés áll. Ha az évhez még nincs gazdasági időszak, előbb hozd létre az <strong>Új gazdasági év</strong> gombbal.</li>
+<li>A hónapok listájában olvasd el a hónap lezárás előtti ellenőrzésének eredményét: kód nélküli E-ÁFA tétel és Normál (nem kontírozott) tranzakció. Ha nincs hiba, mehet.</li>
+<li>Kattints a hónap sorában a <strong>Zárás</strong> gombra. Később a <strong>Nyitás</strong> gombbal újra megnyithatod.</li>
 <li>Erősítsd meg a kérdést. Lezárás után a hónap kontírja nem módosítható, és a hónapba nem menthető számla, bank-, pénztár- és raktárbizonylat.</li>
 </ol>
 
 <div class="call warn"><strong>Figyelem</strong>
-<p>Ha a hónapban még van javítandó tétel, a rendszer ezt kiírja: <em>Figyelem, a hónapban még van javítandó tétel</em>. Zárni ettől még lehet, de a lezárt hónapba utólag már nem tudsz számlát rögzíteni. Ha mégis kell, nyisd meg újra a hónapot a <strong>Megnyitás</strong> gombbal.</p>
+<p>Ha a hónapban még van javítandó tétel, a rendszer ezt kiírja: <em>Figyelem, a hónapban még van javítandó tétel</em>. Zárni ettől még lehet, de a lezárt hónapba utólag már nem tudsz számlát rögzíteni. Ha mégis kell, nyisd meg újra a hónapot a <strong>Nyitás</strong> gombbal. Véglegesen csak a könyvelő jóváhagyása után zárd le a hónapot.</p>
 </div>
 
 <h3 id="automatikus-zaras">Automatikus zárás</h3>
 
-<p>A <strong>Könyvelés → Beállítások → Általános beállítások → Időszakzárás</strong> részen bekapcsolhatod:</p>
+<p>A <strong>Könyvelés → Beállítások → Általános beállítások → Időszakzárás</strong> részen bekapcsolhatod (ezek bekapcsolt Magyar könyvelést igényelnek):</p>
 
 <ul>
 <li><strong>Új év automatikus nyitása</strong>: január 1-jén megnyílik az új év. Az előző év nyitva marad, amíg kézzel le nem zárod.</li>
@@ -49,7 +60,7 @@
 
 <h2 id="atadas">Átadás a könyvelőnek</h2>
 
-<p>A lezárt hónap kontírozott tételeiből fájl készül a könyvelőprogramba. Az átadott tételek <strong>Átadva</strong> státuszt kapnak, így semmi nem megy át kétszer.</p>
+<p>A hónap kontírozott tételeiből fájl készül a könyvelőprogramba. Ez a havi zárás 7. lépése. Az átadott tételek <strong>Átadva</strong> státuszt kapnak, így semmi nem megy át kétszer.</p>
 
 <ol>
 <li>Nyisd meg a <strong>Könyvelés → Havi munka → Átadás a könyvelőnek</strong> oldalt (pénzügyi csomagok). Ha még nincs csomag, kattints a <strong>Létrehozás</strong> gombra, és adj neki nevet (<strong>Csomag neve</strong>).</li>

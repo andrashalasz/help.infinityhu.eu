@@ -8,7 +8,7 @@
 
 <h2 id="magyar-szamlatukor">A magyar számlatükör betöltése</h2>
 
-<p>Nem kell nulláról felépítened. A rendszer tartalmazza a teljes magyar számlatükröt (1–9. számlaosztály). A betöltés után csak azokat a számokat kapcsolod be, amelyeket a cég tényleg használ. A legördülő listákban csak az aktív számok jelennek meg, így nem vész el a lényeg a sok szám között.</p>
+<p>Nem kell nulláról felépítened. A rendszer tartalmazza a teljes magyar számlatükröt (1–9. számlaosztály, a minta 381 főkönyvi számot tartalmaz). A <strong>Magyar alapcsomag</strong> (<a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a>) is felveszi, és a gyakran használt számokat egyből be is kapcsolja. A betöltés után csak azokat a számokat kapcsolod be, amelyeket a cég tényleg használ. A legördülő listákban csak az aktív számok jelennek meg, így nem vész el a lényeg a sok szám között.</p>
 
 <ol>
 <li>Nyisd meg a <strong>Számlatükör</strong> oldalt.</li>
@@ -36,11 +36,15 @@
 <p>Ha egy szám valamiért nem kapcsolható ki, ne törölj körülötte semmit. Előbb cseréld le a szám használatát (például a költségkategóriánál), utána kapcsold ki.</p>
 </div>
 
+<h2 id="technikai-szamla">Az 5299 technikai költségszámla</h2>
+
+<p>A számlatükör része az <strong>5299 Besorolandó költségek (technikai)</strong> számla. Erre kerül az a költség, amelyet a rendszer még nem tudott helyes számra sorolni. Ezt a számlát érdemes alapértelmezett költségszámlának beállítani (<a href="/hu/8-10-beallitasok">8.10 Beállítások</a>). A hónap végére az egyenlegének nullának kell lennie: a havi zárás Kontírozás ellenőrzése lépése ezt is mutatja (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>).</p>
+
 <h2 id="uj-szam">Új főkönyvi szám felvétele</h2>
 
 <ol>
 <li>Kattints a <strong>Létrehozás</strong> gombra.</li>
-<li>Add meg a <strong>Főkönyvi szám</strong> és a <strong>Megnevezés</strong> mezőt.</li>
+<li>Add meg a <strong>Főkönyvi szám</strong> és a <strong>Megnevezés</strong> mezőt. Az új főkönyvi szám csak számjegyekből állhat.</li>
 <li>Válaszd ki a szülőt és a <strong>Csoport</strong> mezőt (például bank, pénztár, ÁFA, tárgyi bruttó, tárgyi écs). A rendszer ebből tudja, mire való a számla.</li>
 <li>Jelöld, hogy <strong>Könyvelhető</strong> vagy <strong>Gyűjtő</strong> számla-e. Könyvelni csak a könyvelhető számlára lehet. A gyűjtő számla az alszámlákat fogja össze.</li>
 </ol>
@@ -49,7 +53,7 @@
 
 <h2 id="betoltes-excelbol">Betöltés Excelből</h2>
 
-<p>Ha a könyvelőtől kapott listát szeretnéd használni, töltsd be fájlból. Kattints a <strong>Tallózás</strong> gombra, válaszd ki a fájlt, majd <strong>Betöltés</strong>. A betöltő fájl mintája a felületről letölthető.</p>
+<p>Ha a könyvelőtől kapott listát szeretnéd használni, töltsd be fájlból. Kattints a <strong>Tallózás</strong> gombra, válaszd ki a fájlt, majd <strong>Betöltés</strong>. A betöltő fájl mintája a <strong>Minta file</strong> hivatkozással tölthető le. Kényelmesebb az <strong>Adatbetöltés</strong> oldal, ahol a mintafájlhoz <em>Útmutató</em> lap tartozik, és a betöltés előtt előnézetet kapsz (<a href="/hu/8-11-adatbetoltes">8.11 Adatbetöltés</a>). Újrafeltöltéskor a meglévő számok módosulnak, nem jönnek létre kétszer, és a betöltés soha nem töröl.</p>
 
 <h2 id="egyenleg">Egyenleg az oldalon</h2>
 
@@ -57,7 +61,7 @@
 
 <h2 id="evat-hozzarendeles">E-ÁFA hozzárendelés</h2>
 
-<p>Az <strong>E-ÁFA hozzárendelés</strong> gombbal soronként beállíthatod a könyvelhető számok alapértelmezett E-ÁFA kódját, az engedélyezett kódokat és az ÁFA-oldalt. Ez magyar ügyfélnél jelenik meg. Hogyan használja a rendszer: lásd a <a href="/hu/8-6-e-afa">8.6 E-ÁFA</a> fejezetet.</p>
+<p>Az <strong>E-ÁFA hozzárendelés</strong> gombbal soronként beállíthatod a könyvelhető számok alapértelmezett E-ÁFA kódját, az engedélyezett kódokat és az ÁFA-oldalt. Ez bekapcsolt Magyar könyvelésnél jelenik meg. A Kontír ellenőrzés <strong>Beállítom</strong> gombja is ide visz, ha egy E-ÁFA kódhoz nincs ÁFA főkönyvi szám (<a href="/hu/8-5-kontirozas">8.5 Kontírozás</a>). Hogyan használja a rendszer: lásd a <a href="/hu/8-6-e-afa">8.6 E-ÁFA</a> fejezetet.</p>
 
 <h2 id="koltseghelyek">Költséghelyek</h2>
 
