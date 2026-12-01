@@ -5,10 +5,10 @@
 <p>A számlatételhez a főkönyvi számot a rendszer ebben a sorrendben keresi. Az első találat nyer:</p>
 
 <ol>
-<li>az <strong>Auto kontírozás</strong> szabály, amelyik illeszkedik a tételre;</li>
+<li>a <strong>Kontírozási szabály</strong>, amelyik illeszkedik a tételre;</li>
 <li>a tételen megadott <strong>költségkategória</strong> főkönyvi száma;</li>
-<li>a <strong>Könyvelési beállítás (táblázat)</strong> cellája: a partner és a termék csoportja alapján;</li>
-<li>az <strong>alapértelmezett szám</strong> (Beállítások → Alapértelmezett főkönyvi számok). A költség alapértelmezett száma lehetőleg az <strong>5299 Besorolandó költségek (technikai)</strong> legyen: a Magyar alapcsomag ezt állítja be, ha még nincs alapértelmezett költségszámla.</li>
+<li>a <strong>Könyvelési csoportok</strong> táblázat cellája: a partner és a termék csoportja alapján;</li>
+<li>az <strong>alapértelmezett szám</strong> (Könyvelés → Beállítások → Általános beállítások → Alapértelmezett főkönyvi számok). A költség alapértelmezett száma lehetőleg az <strong>5299 Besorolandó költségek (technikai)</strong> legyen: a Magyar alapcsomag ezt állítja be, ha még nincs alapértelmezett költségszámla.</li>
 </ol>
 
 <p>Az ÁFA sor főkönyvi számát a rendszer az E-ÁFA kód ÁFA főkönyvi számából veszi. Ha a kódhoz nincs ÁFA főkönyvi szám, a rendszer <strong>nem talál ki csendben tartalék számot</strong>: a tétel <strong>ellenőrzendő</strong> marad a Kontír ellenőrzésben, és ott kell beállítani a hiányzó számot.</p>
@@ -60,9 +60,9 @@
 
 <p>A szállítói számla tételeihez a rendszer költségkategóriát javasol: a szállító korábbi tételeiből vagy az MI-ből. Ezek a <strong>Javasolt költségkategóriák</strong> listában jelennek meg. Ha a javaslat jó, kattints a <strong>Jóváhagyás</strong> gombra. Ha nem, válassz másik kategóriát, és azt hagyd jóvá. A jóváhagyott kategória tanítja a következő javaslatokat.</p>
 
-<h2 id="tablazat">Könyvelési beállítás (táblázat)</h2>
+<h2 id="tablazat">Könyvelési csoportok (táblázat)</h2>
 
-<p><strong>Könyvelés → Beállítások → Könyvelési beállítás (táblázat)</strong>.</p>
+<p><strong>Könyvelés → Beállítások → Kontírozás → Könyvelési csoportok</strong> (az oldal címe: <em>Könyvelési beállítás (táblázat)</em>).</p>
 
 <p>Egy kis táblázat: a sorok a <strong>Partnercsoportok</strong>, az oszlopok a <strong>Termékcsoportok</strong>. A metszéspontba kerül a főkönyvi szám. Két táblázat van: <strong>Értékesítés</strong> (a vevői számla Bevétel sora) és <strong>Beszerzés</strong> (a szállítói számla Költség sora). Így a számlán nem kell főkönyvi számot választanod.</p>
 
@@ -75,9 +75,9 @@
 
 <!-- KÉP: A Könyvelési beállítás táblázat a partner- és termékcsoportokkal | /booking/posting-setup/index | a Belföldi / EU-s / Harmadik országbeli sorok, az Áru / Szolgáltatás / Anyag oszlopok, a kitöltött és üres cellák -->
 
-<h2 id="autokontir">Auto kontírozás szabályok</h2>
+<h2 id="autokontir">Kontírozási szabályok</h2>
 
-<p><strong>Könyvelés → Beállítások → Auto kontírozás</strong>.</p>
+<p><strong>Könyvelés → Beállítások → Kontírozás → Kontírozási szabályok</strong>.</p>
 
 <p>Ha a táblázat kevés, részletes szabályokat is felvehetsz. A szabálynál megadod a <strong>Fő számla</strong> és az <strong>Ellenszámla</strong> (vevő/szállító, bank, pénztár sorra) számát. A feltételek között szerepelhet <strong>Partner</strong> (üresen: <em>Bármely partner</em>) és a <strong>További feltételek</strong>. Ha több szabály illeszkedik, a <strong>Sorrend</strong> mezőben a kisebb szám nyer. A szabályok módosításakor a már meglévő tételeket az <strong>Autokontírozás végrehajtása</strong> gomb kontírozza újra.</p>
 
