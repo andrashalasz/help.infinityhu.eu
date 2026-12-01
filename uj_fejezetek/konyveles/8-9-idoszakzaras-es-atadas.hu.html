@@ -14,13 +14,19 @@
 <p>Két külön menüpont kezeli őket:</p>
 
 <ul>
-<li><strong>Könyvelés → Törzsadatok → Gazdasági időszakok</strong>: az évek listája. Itt hozol létre új évet az <strong>Új gazdasági év</strong> ablakkal, és itt nyitod meg vagy zárod le az egész évet.</li>
-<li><strong>Könyvelés → Havi munka → Hónap zárása</strong>: a kiválasztott év 12 hónapja, hónaponként <strong>Zárás</strong> és <strong>Nyitás</strong> gombbal. Ha a kiválasztott évhez még nincs időszak, az oldal az <strong>Új gazdasági év</strong> létrehozását ajánlja fel.</li>
+<li><strong>Könyvelés → Törzsadatok → Gazdasági időszakok</strong>: az évek listája. Itt hozol létre új évet az <strong>Új gazdasági év</strong> gombbal, és itt nyitod meg vagy zárod le az egész évet.</li>
+<li><strong>Könyvelés → Havi munka → Hónap zárása</strong>: a kiválasztott év 12 hónapja. Itt zárod és nyitod a hónapokat.</li>
 </ul>
 
-<p>Egy hónap állapota lehet: <strong>Új – még nem rögzíthető</strong> (csak törzsadat hozható létre), <strong>Nyitott</strong> (rögzíthető és módosítható), <strong>Lezárt</strong>, <strong>Lezárt – automatikusan</strong>, illetve <strong>Kézzel nyitva</strong>.</p>
+<!-- KÉP: A Gazdasági időszakok lista | /booking/economic-period/index | az évek sorai (Időszak, Kezdete, Vége, Típus, Státusz: Bizonylatok (analitika) és Könyvelés (főkönyv)) és az Új gazdasági év gomb -->
 
-<!-- KÉP: A Gazdasági időszakok lista az év sorával és a lenyitott hónapokkal | /booking/economic-period/index | a Bizonylatok és Könyvelés oszlop állapota, a hónapsorok Lezárás / Megnyitás gombbal és a Lezárás előtti ellenőrzés -->
+<h3 id="uj-gazdasagi-ev">Új gazdasági év</h3>
+
+<p>Az <strong>Új gazdasági év</strong> gombra kattintva felugró ablak nyílik. Az <strong>Év</strong> mezőben a következő év van beírva, az időszak január 1-jétől december 31-ig tart. A <strong>Létrehozandó időszakok</strong> között mindkettő be van jelölve: <strong>Bizonylatok (analitika)</strong> és <strong>Könyvelés (főkönyv)</strong>. A <strong>Státusz</strong> lehet <em>Nyitott</em> (azonnal rögzíthető) vagy <em>Új</em> (még nem rögzíthető, csak törzsadat hozható létre). Eltérő üzleti évnél az <strong>Egyedi dátumok (eltérő üzleti év)</strong> négyzettel megadhatod a kezdő és záró dátumot. A <strong>Mentés</strong> gomb hozza létre az évet.</p>
+
+<!-- KÉP: Az Új gazdasági év ablak | /booking/economic-period/index | az Év mező, a Létrehozandó időszakok jelölőnégyzetei, a Státusz és az Egyedi dátumok négyzet, a Mentés és Mégsem gomb -->
+
+<p>Egy hónap állapota lehet: <strong>Nyitott</strong> (rögzíthető és módosítható), <strong>Lezárt</strong>, illetve <strong>Kézzel nyitva</strong> (az automatika ezt nem zárja vissza).</p>
 
 <h2 id="hogyan-zarj">Így zárod le a hónapot</h2>
 
@@ -34,11 +40,19 @@
 <p><strong>Hónap szerinti kezelés:</strong></p>
 
 <ol>
-<li>Nyisd meg a <strong>Könyvelés → Havi munka → Hónap zárása</strong> oldalt, és válaszd ki az évet. Az oldal tetején a <em>Havi zárás 8/8. lépés</em> jelzés áll. Ha az évhez még nincs gazdasági időszak, előbb hozd létre az <strong>Új gazdasági év</strong> gombbal.</li>
-<li>A hónapok listájában olvasd el a hónap lezárás előtti ellenőrzésének eredményét: kód nélküli E-ÁFA tétel és Normál (nem kontírozott) tranzakció. Ha nincs hiba, mehet.</li>
-<li>Kattints a hónap sorában a <strong>Zárás</strong> gombra. Később a <strong>Nyitás</strong> gombbal újra megnyithatod.</li>
-<li>Erősítsd meg a kérdést. Lezárás után a hónap kontírja nem módosítható, és a hónapba nem menthető számla, bank-, pénztár- és raktárbizonylat.</li>
+<li>Nyisd meg a <strong>Könyvelés → Havi munka → Hónap zárása</strong> oldalt. Az oldal tetején a <em>Havi zárás 8/8. lépés</em> jelzés áll, a <strong>Havi zárás lépései</strong> hivatkozás pedig visszavisz a lépések listájára.</li>
+<li>Az <strong>Év</strong> választóval (vagy a nyilakkal) válaszd ki az évet. Az oldal tetején a <strong>Gazdasági időszakok</strong> gomb az évek listájára visz. Az oldal a kiválasztott év 12 hónapját mutatja (például <em>2026. év hónapjai</em>).</li>
+<li>A táblázatban hónaponként két oszlopot látsz: <strong>Bizonylatok</strong> (számla, bank, pénztár, raktár) és <strong>Könyvelés</strong> (kontír). Mindkettő állapota <em>Nyitott</em> vagy <em>Lezárt</em>. A kézzel megnyitott hónap mellett <em>Kézzel nyitva</em> áll.</li>
+<li>Olvasd el a <strong>Lezárás előtti ellenőrzés</strong> oszlopot: <em>Kód nélküli E-ÁFA tétel: n</em> és <em>Normál (nem kontírozott) tranzakció: n</em>. Ha nincs hiba, <em>Rendben</em> áll.</li>
+<li>Kattints a <strong>Zárás</strong> gombra a <strong>Bizonylatok</strong> vagy a <strong>Könyvelés</strong> oszlopban. A lezárt hónapnál a gomb <strong>Nyitás</strong>: ezzel újra megnyithatod.</li>
+<li>Lezárás után a hónap kontírja nem módosítható, és a hónapba nem menthető számla, bank-, pénztár- és raktárbizonylat.</li>
 </ol>
+
+<!-- KÉP: A Hónap zárása oldal a 2026-os év hónapjaival | /booking/economic-period/monthly?year=2026 | az Év választó, a hónapok sorai Bizonylatok és Könyvelés oszloppal, a Zárás / Nyitás gombok és a Lezárás előtti ellenőrzés -->
+
+<p>Ha a kiválasztott évhez még nincs gazdasági időszak, az oldal ezt írja: <em>Ehhez az évhez még nincs gazdasági időszak.</em> Az <strong>Új gazdasági év</strong> gombbal azonnal létrehozhatod.</p>
+
+<!-- KÉP: A Hónap zárása oldal egy olyan évnél, amelyhez nincs időszak | /booking/economic-period/monthly?year=2031 | az üres állapot szövege és az Új gazdasági év gomb -->
 
 <div class="call warn"><strong>Figyelem</strong>
 <p>Ha a hónapban még van javítandó tétel, a rendszer ezt kiírja: <em>Figyelem, a hónapban még van javítandó tétel</em>. Zárni ettől még lehet, de a lezárt hónapba utólag már nem tudsz számlát rögzíteni. Ha mégis kell, nyisd meg újra a hónapot a <strong>Nyitás</strong> gombbal. Véglegesen csak a könyvelő jóváhagyása után zárd le a hónapot.</p>
