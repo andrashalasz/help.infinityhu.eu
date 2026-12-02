@@ -1,0 +1,114 @@
+<p>A megrendelés a vevői rendelés központi bizonylata: innen indul a beszerzés, itt látszik a készletfoglalás, és innen készül a díjbekérő, az előlegszámla, a szállítólevél és a végszámla.</p>
+
+<p><img src="/media/img_d30d0af4fa2d.png" class="shot" loading="lazy" alt="Megrendelés fejléce az állapotcímkékkel, a bizonylatlánccal és a kapcsolódó számlákkal"></p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Megrendelések → Megrendelések.</strong> Új megrendelés kétféleképpen készül:</p>
+
+<ul>
+<li><p><strong>Ajánlatból</strong> – a lezárt ajánlaton a <strong>Megrendelés</strong> gombbal (lásd <a href="/hu/9-1-ajanlatok">9.1 Ajánlatok</a>). Ilyenkor a forrás „Ajánlat”, és az ajánlat tételei, árai, kézbesítési módja, szállítási és fizetési címe átkerül.</p></li>
+<li><p><strong>Közvetlenül</strong> – a lista fölötti <strong>+ Létrehozás</strong> gombbal, vevő kiválasztásával.</p></li>
+</ul>
+
+<h2 id="foglalas">Készletfoglalás</h2>
+
+<p>Mentéskor a rendszer a szabad készletből lefoglalja a tételeket. Ha valamelyik termék nincs raktáron, sárga sáv jelzi: <em>„Néhány termék nincs készleten, ezért nem lehetett lefoglalni…”</em>, mellette a <strong>Rendelés indítása</strong> gombbal.</p>
+
+<ol>
+<li><p><strong>Kattints a Rendelés indítása gombra.</strong> Megnyílik a „Beszerzésre váró termékek” ablak, a hiányzó tételek előre kijelölve.</p></li>
+<li><p><strong>Válaszd ki tételenként a szállítót</strong> a Szállítók oszlopban.</p></li>
+<li><p><strong>Kattints a + Szállítói megrendelés létrehozása gombra.</strong> A szállítói rendelés létrejön, és megjelenik a bizonylatláncban. A folytatást lásd: <a href="/hu/9-3-szallitoi-megrendelesek">9.3 Szállítói megrendelések</a>.</p></li>
+</ol>
+
+<p>Amikor a szállítói rendelésre érkező árut bevételezik, a rendszer <strong>magától lefoglalja</strong> a várakozó megrendelésre. Előbb azt a rendelést tölti fel, amelyikből a szállítói rendelés indult, utána a többit érkezési sorrendben. A tétel állapota ekkor „Foglalt: Végleges” lesz.</p>
+
+<h3 id="foglalas-oszlopai">A tételtábla foglalási oszlopai</h3>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Oszlop</th><th>Jelentése</th></tr></thead>
+<tbody>
+<tr><td><strong>Státusz</strong></td><td>Beszerzésre vár · Szállítói megrendelés: PU/… · Foglalt: Végleges.</td></tr>
+<tr><td><strong>Foglalt menny.</strong></td><td>Ennyi darab van a raktárban erre a rendelésre félretéve.</td></tr>
+<tr><td><strong>Foglalás védelme</strong></td><td><em>Védett foglalás</em>, ha a rendelésre már érkezett pénz (kifizetett díjbekérő vagy előlegszámla). Védett foglalást csak külön jogosultsággal lehet elvonni.</td></tr>
+<tr><td><strong>Kiszállított menny.</strong></td><td>Szállítólevélen már kiadott mennyiség.</td></tr>
+<tr><td><strong>Számlázott menny.</strong></td><td>Végszámlán már kiszámlázott mennyiség.</td></tr>
+</tbody>
+</table>
+
+<p>A gombsorban a <strong>Foglalás</strong> gomb újrafuttatja a foglalást (pl. ha közben érkezett áru), a <strong>Foglalás feloldása</strong> pedig felszabadítja a rendelés foglalását. A foglalt rendelés továbbra is menthető és sztornózható.</p>
+
+<h2 id="szamlazas">Számlázás a megrendelésről</h2>
+
+<p>A <strong>Számlázás</strong> gomb menüjében három lehetőség van: <strong>Díjbekérő</strong>, <strong>Előlegszámla</strong> és <strong>Számlázás</strong>. A tipikus előleges folyamat:</p>
+
+<h3 id="dijbekero">1. Díjbekérő</h3>
+
+<p>A <strong>Számlázás → Díjbekérő</strong> ablakban add meg, mennyit kérsz előre:</p>
+
+<p><img src="/media/img_335e746479bf.png" class="shot" loading="lazy" alt="Díjbekérő összege ablak: 30%, 50%, 100% gyorsgombok, százalék vagy fix bruttó összeg"></p>
+
+<ul>
+<li><p><strong>Gyorsválasztás</strong> – 30%, 50% vagy 100%;</p></li>
+<li><p><strong>A rendelés értékének százaléka</strong> – tetszőleges százalék;</p></li>
+<li><p><strong>Fix bruttó összeg</strong> – a rendelés pénznemében.</p></li>
+</ul>
+
+<p>Az ablak tetején látszik, mennyi kérhető még a rendelésből. A <strong>Díjbekérő létrehozása</strong> után a tervezet a saját „Díjbekérő” számlatömbjében nyílik meg; a fizetési határidő a vevő fizetési határideje. Lezárás után a megrendelés állapota „Díjbekérő fizetésre vár”.</p>
+
+<div class="call tip">
+<p>A díjbekérők saját számlatömbbe kerülnek (sorszám pl. DB/2026/000001). A tömböt a rendszer magától hozza létre; az előtagja és a számformátuma a <strong>Pénzügy → Beállítások → Számla- és nyugtatömbök</strong> menüben módosítható.</p>
+</div>
+
+<div class="call tip">
+<p>A díjbekérő nem számla: nem növeli a rendelés számlázott mennyiségét, nem számít kintlévőségnek, és nem megy a NAV-hoz. A számlalistán „Díjbekérő” típussal jelenik meg.</p>
+</div>
+
+<h3 id="befizetes">2. A befizetés rögzítése</h3>
+
+<p>Amikor a pénz megérkezett, a számlalistán (Pénzügy → Számlák) a díjbekérő sorában rögzítsd a befizetést (Beérkező utalás): dátum és összeg. A bankszámla a díjbekérő pénzneme szerint választódik ki. Mentés után a díjbekérő „Fizetett”, a megrendelés „Díjbekérő kifizetve”.</p>
+
+<h3 id="elolegszamla">3. Előlegszámla</h3>
+
+<p>A <strong>Számlázás → Előlegszámla</strong> egyetlen „Előleg” tétellel készíti el az előlegszámlát a befizetett összegre. A teljesítés napja a befizetés napja. Devizás rendelésnél az előlegszámla is a rendelés pénznemében készül.</p>
+
+<h3 id="vegszamla">4. Végszámla</h3>
+
+<p>Kétféleképpen készülhet:</p>
+
+<ul>
+<li><p><strong>Végszámla (előleglevonással)</strong> – a rendelés összes tételét számlázza. Az ablak listázza a vevő nyitott előlegszámláit; a végszámlán a termékek alatt mínuszban szerepel az előleg, hivatkozással az előlegszámlára.</p></li>
+<li><p><strong>Számla szállítólevelekből</strong> – ha a rendelést szállítólevéllel (részletekben) adtad ki. Kijelölöd, mely szállítólevelek kerüljenek a számlára, és megadhatod a levonandó előleget; üresen hagyva a rendszer annyit von le, amennyit a számla összege enged. Egy szállítólevél csak egyszer számlázható.</p></li>
+</ul>
+
+<p>A szállítólevelekből készült végszámla PDF-jén minden tétel alatt ott a szállítólevél sorszáma, az előleg-levonás alatt az előlegszámláé.</p>
+
+<h2 id="szallitolevel">Szállítólevél és részszállítás</h2>
+
+<p>A <strong>Szállítólevél (részszállítás)</strong> gomb ablakában tételenként megadod, mennyi megy ki most. Csak foglalt mennyiség adható ki.</p>
+
+<p><img src="/media/img_240e07a444f1.png" class="shot" loading="lazy" alt="Szállítólevél kiállítása ablak tételenkénti mennyiséggel"></p>
+
+<p>A <strong>Szállítólevél kiállítása</strong> raktári kivétet készít; ennek lezárásakor csökken a készlet, és a szállítólevél sorszámot kap. Egy rendelés több szállítólevélen is kiadható; amíg van még ki nem adott tétel, a rendelés nyitva marad. A kivétből a Nyomtatás menüben nyomtatható a szállítólevél.</p>
+
+<h2 id="kapcsolodo-szamlak">Kapcsolódó számlák és bizonylatlánc</h2>
+
+<p>A megrendelés adatlapján a <strong>Számla</strong> sor típus szerint mutatja a rendeléshez készült bizonylatokat (Díjbekérő · Előlegszámla · Számla), kattintható sorszámmal. A fejléc alatti bizonylatlánc az ajánlatot, a szállítói rendelést és a raktármozgásokat köti össze.</p>
+
+<h2 id="statuszok">A megrendelés állapotai</h2>
+
+<p>A cím mellett egyszerre több címke is látszhat: egy a rendelés útjáról, egy a foglalásról.</p>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Címke</th><th>Jelentése</th></tr></thead>
+<tbody>
+<tr><td><strong>Nyitott</strong></td><td>Mentett megrendelés, foglalás még nincs vagy részleges.</td></tr>
+<tr><td><strong>Foglalt</strong> · <strong>Foglalás: teljes</strong></td><td>Minden tétel le van foglalva.</td></tr>
+<tr><td><strong>Szállításra kész</strong></td><td>Minden tétel raktáron van, kiadható.</td></tr>
+<tr><td><strong>Díjbekérő fizetésre vár</strong> · <strong>Előlegre vár</strong></td><td>Lezárt, ki nem fizetett díjbekérő van.</td></tr>
+<tr><td><strong>Díjbekérő kifizetve</strong></td><td>A díjbekérőt kifizették, az előlegszámla elkészíthető.</td></tr>
+<tr><td><strong>Rendelés szállítva</strong></td><td>Szállítólevéllel kiadva.</td></tr>
+<tr><td><strong>Teljesített</strong> · <strong>Lezárt</strong></td><td>Kiszállítva és kiszámlázva.</td></tr>
+<tr><td><strong>Törölt</strong></td><td>Sztornózott megrendelés, a foglalás felszabadul.</td></tr>
+</tbody>
+</table>

@@ -1,0 +1,77 @@
+<p>A vevői megkeresés után árajánlatot készítünk, kiküldjük a vevőnek, és ha elfogadja, egy gombnyomással megrendelést készítünk belőle. Az ajánlat nem foglal készletet, a tételeknek nem kell raktáron lenniük.</p>
+
+<p><img src="/media/img_d5c9809a55a1.png" class="shot" loading="lazy" alt="Ajánlat szerkesztése: vevő, eladó, részletek és az érvényesség gyorsgombjai"></p>
+
+<h2 id="hol-talalod">Hol találod</h2>
+
+<p><strong>Megrendelések → Ajánlatok.</strong> A lista fölötti <strong>+ Létrehozás</strong> gombbal indul az új ajánlat.</p>
+
+<h2 id="uj-ajanlat">Új ajánlat készítése</h2>
+
+<ol>
+<li><p><strong>Válaszd ki a vevőt</strong> a Vevő keresőmezőben (név vagy partnerazonosító). A rendszer ekkor létrehozza az ajánlatot, és a partnertörzsből kitölti a fejlécet.</p></li>
+<li><p><strong>Ellenőrizd a részleteket</strong> a jobb oldalon: fizetési mód, kézbesítés típusa, pénznem, érvényesség.</p></li>
+<li><p><strong>Vedd fel a tételeket</strong> az <strong>Új tétel</strong> gombbal (a cikktörzsből), vagy az <strong>Új árucikk</strong> gombbal, ha a termék még nincs a törzsben.</p></li>
+<li><p><strong>Mentsd</strong> az ajánlatot, nézd meg az <strong>Előnézet</strong>-ben, majd <strong>zárd le</strong>.</p></li>
+</ol>
+
+<h3 id="oroklodo-adatok">Mit tölt ki magától a rendszer</h3>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Mező</th><th>Honnan jön</th></tr></thead>
+<tbody>
+<tr><td><strong>Fizetési mód</strong></td><td>A partner alapértelmezett fizetési módja.</td></tr>
+<tr><td><strong>Pénznem</strong></td><td>A partner pénzneme (az alapértelmezett bankszámlája szerint). EUR-os partnernél az ajánlat euróban készül, az árfolyam is megjelenik.</td></tr>
+<tr><td><strong>Ár</strong></td><td>Az ajánlat pénznemének megfelelő árlista ára (pl. „Lista ár EUR”). Tételenként átírható.</td></tr>
+<tr><td><strong>ÁFA</strong></td><td>A vevő és az eladó adatai alapján: belföldön a termék kulcsa, közösségi adószámos EU-s céges vevőnél 0% (KBAET).</td></tr>
+<tr><td><strong>Érvényes</strong></td><td>A cégbeállítás szerinti alapértelmezés (30 nap).</td></tr>
+</tbody>
+</table>
+
+<h3 id="ervenyesseg">Érvényesség gyorsgombjai</h3>
+
+<p>Az <strong>Érvényes</strong> mező alatti gombokkal egy kattintással állítható be a lejárat: <strong>+7 nap</strong>, <strong>+15 nap</strong>, <strong>+30 nap</strong> vagy <strong>Hónap vége</strong>. A dátum kézzel is átírható.</p>
+
+<h2 id="fedezet">Fedezet panel</h2>
+
+<p>A tételek alatt a <strong>Fedezet</strong> panel tételenként mutatja a nettó eladási árat, a beszerzési értéket, a fedezetet, a fedezet százalékát és a haszonkulcsot. Devizás ajánlatnál az összegeket a mai MNB-árfolyamon forintra számolja.</p>
+
+<p><img src="/media/img_b66f75087b9f.png" class="shot" loading="lazy" alt="Az ajánlat tételei és alatta a Fedezet panel"></p>
+
+<div class="call tip">
+<p>A Fedezet panel csak annak látszik, akinek a szerepköre jogosult a beszerzési árak megtekintésére. A vevőnek küldött ajánlaton soha nem jelenik meg.</p>
+</div>
+
+<h2 id="elonezet">Előnézet és nyomtatás</h2>
+
+<p>Az <strong>Előnézet</strong> gomb az ajánlatot a Sablonkezelőben beállított sablonnal mutatja meg (Rendszer → Sablonkezelő). A sablon nyelve a vevő országát követi: német vevőnél például német feliratokkal készül. Az előnézetből PDF is letölthető.</p>
+
+<h2 id="lezaras">Lezárás</h2>
+
+<p>A <strong>Lezárás</strong> gomb megkérdezi, hogyan véglegesítsd az ajánlatot:</p>
+
+<p><img src="/media/img_a5cb0df7ab72.png" class="shot" loading="lazy" alt="Lezárás ablak: Email küldés és lezárás, vagy csak Lezárás"></p>
+
+<ul>
+<li><p><strong>Email küldés és lezárás</strong> – lezárja az ajánlatot, és e-mailben, PDF-melléklettel el is küldi a vevőnek.</p></li>
+<li><p><strong>Lezárás</strong> – csak lezárja az ajánlatot, levél nem megy ki. Ezt válaszd, ha az ajánlatot máshogy juttatod el a vevőhöz.</p></li>
+</ul>
+
+<p>Lezárás után az ajánlat sorszámot kap (pl. A/20261128/00001), és már nem szerkeszthető. Ha módosítani kell, az <strong>Új ajánlat ez alapján</strong> gombbal másolat készíthető.</p>
+
+<h2 id="megrendeles">Megrendelés az ajánlatból</h2>
+
+<p>Ha a vevő elfogadta az ajánlatot, kattints a lezárt ajánlaton a <strong>Megrendelés</strong> gombra. A rendszer létrehozza a megrendelést az ajánlat összes adatával (tételek, árak, kézbesítés, szállítási és számlázási cím), a forrása „Ajánlat” lesz, az ajánlat állapota pedig „Megrendelve”. A folytatást lásd: <a href="/hu/9-2-megrendelesek">9.2 Megrendelések</a>.</p>
+
+<h2 id="statuszok">Az ajánlat állapotai</h2>
+
+<table class="erp-table">
+<thead><tr class="header"><th>Állapot</th><th>Jelentése</th></tr></thead>
+<tbody>
+<tr><td><strong>Új / Nyitott</strong></td><td>Szerkeszthető, még nincs sorszáma.</td></tr>
+<tr><td><strong>Lezárt</strong></td><td>Végleges, sorszámot kapott, nyomtatható és kiküldhető.</td></tr>
+<tr><td><strong>Megrendelve</strong></td><td>Megrendelés készült belőle.</td></tr>
+</tbody>
+</table>
+
+<p>Az ajánlat fejlécében, a cím alatt látszik a bizonylatlánc (ajánlat › megrendelés › szállítói rendelés › bevét); a sorszámokra kattintva a kapcsolódó bizonylat nyílik meg.</p>
